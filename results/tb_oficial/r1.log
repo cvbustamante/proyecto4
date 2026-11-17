@@ -1,0 +1,13 @@
+WARNING: rtl/pochoco_ram.v:36: $readmemh(sw/trade.hex): Not enough words in the file for the requested range [0:511].
+Patrimonio final:          10058
+Ordenes ejecutadas:        1
+Perdida maxima:            1575
+No operar:                 10000
+Comprar y mantener:        10325
+Peor caso precio->decision: 189 ciclos (disponibles: 249762)
+Detalle por tick en decisiones.csv
+PASS MISO sin valores X
+PASS el programa escribe DECISION
+PASS el programa lee todos los precios
+PASS la decision llega antes del siguiente tick
+Testbenchs aprobados: 4/4

@@ -1,0 +1,16 @@
+practica.csv (tb oficial, 20000 ticks, R3): 0 lineas de diff
+alcista_0: 0 lineas de diff, tb 4/4 PASS
+alcista_1: 0 lineas de diff, tb 4/4 PASS
+bajista_0: 0 lineas de diff, tb 4/4 PASS
+bajista_1: 0 lineas de diff, tb 4/4 PASS
+lateral_0: 0 lineas de diff, tb 4/4 PASS
+lateral_1: 0 lineas de diff, tb 4/4 PASS
+regimenes_0: 0 lineas de diff, tb 4/4 PASS
+regimenes_1: 0 lineas de diff, tb 4/4 PASS
+saltos_0: 0 lineas de diff, tb 4/4 PASS
+saltos_1: 0 lineas de diff, tb 4/4 PASS
+tranquila_0: 0 lineas de diff, tb 4/4 PASS
+tranquila_1: 0 lineas de diff, tb 4/4 PASS
+volatil_0: 0 lineas de diff, tb 4/4 PASS
+volatil_1: 0 lineas de diff, tb 4/4 PASS
+EQUIVALENCIA OK

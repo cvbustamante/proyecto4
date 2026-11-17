@@ -1,0 +1,7 @@
+variante,descripcion,sb_lut4,icestorm_lc,bram,fmax_mhz,timing_25mhz,palabras_imagen,ticks,ic_prom,ic_peor,ciclos_prom,ciclos_peor,cpi,us_prom,us_peor,margen_r3,decisiones_por_s,ciclos_kernel,s_kernel,ops_s_kernel,bytes_kernel,speedup_amdahl,speedup_medido,speedup_peor
+base_ref,"repo base sin cambios (PC 32 bits, sin contadores)",908,1077,12,45.24,PASS,,,,,,,,,,,,,,,,,,
+sw,solo software (PC 11 bits + contadores),897,1059,12,45.18,PASS,232,20000,77.0,131,175.7,292,2.281,7.03,11.68,7.7x,142282,73.0,1.00,2.055e+06,25,1.000,1.000,1.000
+shift,shifter barato: SRL/SRA 0..7 bits,1016,1184,12,44.95,PASS,209,20000,54.0,109,127.7,246,2.364,5.11,9.84,9.2x,195752,25.0,2.92,6.000e+06,13,1.376,1.376,1.187
+ema,custom-0 emaK de 20 bits,1022,1186,12,42.58,PASS,205,20000,50.0,106,119.7,240,2.393,4.79,9.60,9.4x,208833,17.0,4.29,8.824e+06,13,1.468,1.468,1.217
+shift_full,barrel shifter completo de 32 bits,1288,1453,12,,NO_PNR,209,,,,,,,,,,,,,,,,,
+ema_full,"emaK de 32 bits, K 0..15",1149,1310,12,,NO_PNR,205,,,,,,,,,,,,,,,,,

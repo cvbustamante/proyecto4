@@ -1,0 +1,9 @@
+variante=sw
+asm=-D USE_SHIFT=0 -D USE_EMA=0
+chparam=-set Shifter 0 -set EmaInsn 0
+sb_lut4=897
+icestorm_lc=1059
+bram=12
+fmax_mhz=45.18
+timing_25mhz=PASS
+palabras_imagen=232

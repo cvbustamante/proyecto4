@@ -1,0 +1,11 @@
+# POR separado (SPI 16 ciclos, core 256 ciclos), echo.s, 4 ticks
+PASS MISO sin valores X
+PASS el programa escribe DECISION
+PASS el programa lee todos los precios
+PASS la decision llega antes del siguiente tick
+Testbenchs aprobados: 4/4
+tick,precio,decision,caja,acciones,patrimonio
+0,151,00,10000,0,10000
+1,148,97,10000,0,10000
+2,149,94,10000,0,10000
+3,148,95,10000,0,10000

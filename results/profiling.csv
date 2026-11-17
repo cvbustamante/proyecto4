@@ -1,0 +1,34 @@
+variante,seccion,ciclos_ventana,frac_ventana,ciclos_total,frac_total,retiradas
+sw,polling,259921,0.0740,46105557,0.9221,17731368
+sw,leer precio y ciclos,120000,0.0341,120000,0.0024,40000
+sw,ronda nueva,679989,0.1935,679989,0.0136,279995
+sw,contabilidad (aplicar orden),61335,0.0175,61335,0.0012,20591
+sw,EMAs (kernel),1460003,0.4155,1460003,0.0292,680002
+sw,warm-up y senal,598288,0.1703,598288,0.0120,260905
+sw,decidir + sw DECISION,333938,0.0950,373938,0.0075,176972
+sw,"display, LEDs, boton",0,0.0000,600022,0.0120,260022
+sw,tabla p<<k (contabilidad),682,0.0002,682,0.0000,330
+sw,reset,0,0.0000,23,0.0000,11
+shift,polling,260020,0.1018,47065557,0.9413,18100599
+shift,leer precio y ciclos,120000,0.0470,120000,0.0024,40000
+shift,ronda nueva,679989,0.2662,679989,0.0136,279995
+shift,contabilidad (aplicar orden),61335,0.0240,61335,0.0012,20591
+shift,EMAs (kernel),500003,0.1958,500003,0.0100,220002
+shift,warm-up y senal,598288,0.2342,598288,0.0120,260905
+shift,decidir + sw DECISION,333938,0.1307,373938,0.0075,176972
+shift,"display, LEDs, boton",0,0.0000,600022,0.0120,260022
+shift,tabla p<<k (contabilidad),682,0.0003,682,0.0000,330
+shift,reset,0,0.0000,23,0.0000,11
+ema,polling,260017,0.1086,47225557,0.9445,18162137
+ema,leer precio y ciclos,120000,0.0501,120000,0.0024,40000
+ema,ronda nueva,679989,0.2840,679989,0.0136,279995
+ema,contabilidad (aplicar orden),61335,0.0256,61335,0.0012,20591
+ema,EMAs (kernel),340003,0.1420,340003,0.0068,140002
+ema,warm-up y senal,598288,0.2499,598288,0.0120,260905
+ema,decidir + sw DECISION,333938,0.1395,373938,0.0075,176972
+ema,"display, LEDs, boton",0,0.0000,600022,0.0120,260022
+ema,tabla p<<k (contabilidad),682,0.0003,682,0.0000,330
+ema,reset,0,0.0000,23,0.0000,11
+sw,amdahl,kernel=73.00,s=1.000,pred=1.0000,med=1.0000,peor=1.0000
+shift,amdahl,kernel=25.00,s=2.920,pred=1.3759,med=1.3758,peor=1.1870
+ema,amdahl,kernel=17.00,s=4.294,pred=1.4678,med=1.4677,peor=1.2167

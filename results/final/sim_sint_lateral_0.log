@@ -1,0 +1,14 @@
+WARNING: rtl/pochoco_ram.v:36: $readmemh(build/final/trade.hex): Not enough words in the file for the requested range [0:511].
+Serie: tb/sint/lateral_0.csv  periodo 30000 ns  ticks 20000
+Patrimonio final:          14378
+Ordenes ejecutadas:        22
+Perdida maxima:            4926
+No operar:                 10000
+Comprar y mantener:        19471
+Peor caso precio->decision: 246 ciclos (disponibles: 512)
+Peor caso decision->poll:   34 ciclos
+PASS MISO sin valores X
+PASS el programa escribe DECISION
+PASS el programa lee todos los precios
+PASS la decision llega antes del siguiente tick
+Testbenchs aprobados: 4/4

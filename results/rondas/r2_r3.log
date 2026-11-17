@@ -1,0 +1,6 @@
+WARNING: rtl/pochoco_ram.v:36: $readmemh(sw/trade.hex): Not enough words in the file for the requested range [0:511].
+rondas: T1=1000000 GAP=20000000 T2=100000 BTN=0, precios perdidos 0
+lo que quedo en DECISION al final de la ronda 1 y la maestra ejecuta en el tick 0 de la ronda 2: 7f
+ronda 2: 50 ticks, ordenes en ticks ['0', '17', '34', '35']
+diferencias con ref (dec0=7f): 0 []
+PASS rondas

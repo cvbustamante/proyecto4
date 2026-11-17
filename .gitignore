@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+# todo lo que se regenera (sintesis, bitstreams, simulaciones)
+build/
+*.vcd
+# lo deja el tb oficial en la raiz; las copias que usamos estan en results/tb_oficial/
+/decisiones.csv

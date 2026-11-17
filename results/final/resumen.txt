@@ -1,0 +1,9 @@
+variante=final
+asm=
+chparam=
+sb_lut4=1016
+icestorm_lc=1184
+bram=12
+fmax_mhz=44.95
+timing_25mhz=PASS
+palabras_imagen=209

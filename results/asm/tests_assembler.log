@@ -1,0 +1,26 @@
+# python3 -m unittest discover -s tests -v  (GNU as: GNU assembler (xPack GNU RISC-V Embedded GCC x86_64) 2.43.1)
+test_abi_y_x (test_assembler.TestConocidas.test_abi_y_x) ... ok
+test_codificaciones (test_assembler.TestConocidas.test_codificaciones) ... ok
+test_custom0_ema (test_assembler.TestConocidas.test_custom0_ema) ... ok
+test_inmediato_fuera_de_rango (test_assembler.TestConocidas.test_inmediato_fuera_de_rango) ... ok
+test_rv32e_sin_x16 (test_assembler.TestConocidas.test_rv32e_sin_x16) ... ok
+test_custom0 (test_assembler.TestContraGNU.test_custom0) ... ok
+test_pseudo (test_assembler.TestContraGNU.test_pseudo) ... ok
+test_todas_las_instrucciones (test_assembler.TestContraGNU.test_todas_las_instrucciones) ... ok
+test_trade_completo (test_assembler.TestContraGNU.test_trade_completo) ... ok
+test_call (test_assembler.TestPseudoYDirectivas.test_call) ... ok
+test_datos_y_etiquetas (test_assembler.TestPseudoYDirectivas.test_datos_y_etiquetas) ... ok
+test_equ_y_define (test_assembler.TestPseudoYDirectivas.test_equ_y_define) ... ok
+test_if (test_assembler.TestPseudoYDirectivas.test_if) ... ok
+test_la (test_assembler.TestPseudoYDirectivas.test_la) ... ok
+test_li (test_assembler.TestPseudoYDirectivas.test_li) ... ok
+test_listing (test_assembler.TestPseudoYDirectivas.test_listing) ... ok
+ok
+test_pseudo (test_assembler.TestPseudoYDirectivas.test_pseudo) ... ok
+test_echo (test_assembler.TestTrade.test_echo) ... ok
+test_variantes_caben (test_assembler.TestTrade.test_variantes_caben) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.408s
+
+OK

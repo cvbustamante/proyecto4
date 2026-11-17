@@ -1,0 +1,19 @@
+ema_cruce: elegido en mitad A (ticks 0-9999) = (3, 8, 1024) -> A=13854 | valida en B=6320
+ema_cruce: elegido en mitad B (ticks 10000-19999) = (4, 9, 1536) -> B=9120 | valida en A=9947
+ema_cruce: rango en B de todas las configs: 5363..9120
+ema_cruce_rel: elegido en mitad A (ticks 0-9999) = (5, 7, 4) -> A=17453 | valida en B=10133
+ema_cruce_rel: elegido en mitad B (ticks 10000-19999) = (5, 8, 4) -> B=10414 | valida en A=9913
+ema_cruce_rel: rango en B de todas las configs: 5293..10414
+referencias: comprar y mantener A=10853 B=6035, no operar=10000
+  ema_cruce_rel (5, 7, 4): full=11022 A=17453 B=10133 seg_exc=629 sint_exc=-159
+  ema_cruce_rel (4, 7, 4): full=11619 A=11688 B=8986 seg_exc=483 sint_exc=-518
+  ema_cruce_rel (5, 8, 4): full=9506 A=9913 B=10414 seg_exc=289 sint_exc=-466
+  ema_cruce_rel (3, 7, 4): full=9542 A=10205 B=8441 seg_exc=364 sint_exc=-577
+  ema_cruce_rel (3, 8, 4): full=11880 A=12707 B=8458 seg_exc=370 sint_exc=-592
+  ema_cruce_rel (4, 8, 4): full=11703 A=11810 B=8900 seg_exc=394 sint_exc=-651
+  ema_cruce (4, 9, 1024): full=9116 A=11086 B=8110 seg_exc=379 sint_exc=-713
+  ema_cruce (3, 9, 1024): full=9302 A=13840 B=6126 seg_exc=310 sint_exc=-673
+  ema_cruce (4, 8, 1024): full=10408 A=12364 B=8761 seg_exc=468 sint_exc=-841
+  ema_cruce_rel (3, 9, 4): full=9735 A=11003 B=8194 seg_exc=164 sint_exc=-547
+  ema_cruce_rel (4, 7, 5): full=9359 A=11246 B=7761 seg_exc=330 sint_exc=-737
+  ema_cruce (5, 7, 512): full=9398 A=12052 B=7752 seg_exc=385 sint_exc=-792

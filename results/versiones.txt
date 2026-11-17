@@ -1,0 +1,10 @@
+yosys:          Yosys 0.70+286 (git sha1 63eecf3dd, Release, Clang /usr/bin/clang++ 21.1.8)
+nextpnr-ice40:  "nextpnr-ice40" -- Next Generation Place and Route (Version nextpnr-0.11.1-85-ga2c64799)
+icepack:        Usage: /home/conib/oss-cad-suite/libexec/icepack [options] [input-file [output-file]] (IceStorm de oss-cad-suite 20261101)
+iceprog:        Simple programming tool for FTDI-based Lattice iCE programmers. (mismo paquete)
+iverilog:       Icarus Verilog version 14.0 (devel) (s20260301-794-gdfc800afd-dirty)
+python3:        Python 3.11.6
+matplotlib:     no instalado en este python
+GNU as (tests): GNU assembler (xPack GNU RISC-V Embedded GCC x86_64) 2.43.1
+python (analisis, ref/ y graficos): 3.14.3 | matplotlib 3.10.8 | numpy 2.4.4
+oss-cad-suite:  20261101 (linux-x64, en WSL Ubuntu)

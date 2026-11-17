@@ -1,0 +1,19 @@
+WARNING: rtl/pochoco_ram.v:36: $readmemh(build/test_isa.hex): Not enough words in the file for the requested range [0:511].
+ok   srai 0 = -70000
+ok   srai 1 = -35000
+ok   srai 2 = -17500
+ok   srai 3 = -8750
+ok   srai 4 = -4375
+ok   srai 5 = -2188
+ok   srai 6 = -1094
+ok   srai 7 = -547
+ok   srli 3 = 536862162
+ok   srli 7 = 510
+ok   ema1 = 38812
+ok   ema4 = 15653
+ok   ema7 = 12758
+ok   ema4 bajando = 61971
+ok   auipc x5, 0 (= su PC) = 152
+ok   jal link (= PC + 4) = 164
+tb_isa: 0 errores
+PASS tb_isa

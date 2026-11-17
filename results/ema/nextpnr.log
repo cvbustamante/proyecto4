@@ -1,0 +1,448 @@
+Info: constrained 'i_Clk' to bel 'X0/Y8/io1'
+Warning: unmatched constraint 'i_UART_RX' (on line 5)
+Warning: unmatched constraint 'o_UART_TX' (on line 6)
+Info: constrained 'o_LED[0]' to bel 'X13/Y6/io1'
+Info: constrained 'o_LED[1]' to bel 'X13/Y7/io0'
+Info: constrained 'o_LED[2]' to bel 'X13/Y7/io1'
+Info: constrained 'o_LED[3]' to bel 'X13/Y8/io0'
+Info: constrained 'i_Switch[0]' to bel 'X13/Y4/io1'
+Info: constrained 'i_Switch[1]' to bel 'X13/Y3/io1'
+Info: constrained 'i_Switch[2]' to bel 'X13/Y6/io0'
+Info: constrained 'i_Switch[3]' to bel 'X13/Y4/io0'
+Info: constrained 'o_Segment1_A' to bel 'X0/Y13/io1'
+Info: constrained 'o_Segment1_B' to bel 'X0/Y13/io0'
+Info: constrained 'o_Segment1_C' to bel 'X5/Y17/io1'
+Info: constrained 'o_Segment1_D' to bel 'X6/Y17/io0'
+Info: constrained 'o_Segment1_E' to bel 'X6/Y17/io1'
+Info: constrained 'o_Segment1_F' to bel 'X0/Y14/io1'
+Info: constrained 'o_Segment1_G' to bel 'X0/Y14/io0'
+Info: constrained 'o_Segment2_A' to bel 'X1/Y17/io1'
+Info: constrained 'o_Segment2_B' to bel 'X2/Y17/io1'
+Info: constrained 'o_Segment2_C' to bel 'X3/Y17/io1'
+Info: constrained 'o_Segment2_D' to bel 'X4/Y17/io1'
+Info: constrained 'o_Segment2_E' to bel 'X5/Y17/io0'
+Info: constrained 'o_Segment2_F' to bel 'X0/Y12/io0'
+Info: constrained 'o_Segment2_G' to bel 'X4/Y17/io0'
+Info: constrained 'i_SPI_CS_n' to bel 'X13/Y11/io1'
+Info: constrained 'i_SPI_MOSI' to bel 'X13/Y11/io0'
+Info: constrained 'o_SPI_MISO' to bel 'X13/Y9/io0'
+Info: constrained 'i_SPI_SCLK' to bel 'X13/Y8/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:      864 LCs used as LUT4 only
+Info:      158 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      150 LCs used as DFF only
+Info: Packing carries..
+Info:        2 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        0 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting i_Clk$SB_IO_IN (fanout 332)
+Info: promoting por_cnt_SB_LUT4_I3_O [reset] (fanout 154)
+Info: promoting u_ram.mem.1.1_RDATA_8_SB_DFFER_Q_E_SB_LUT4_I3_O [cen] (fanout 57)
+Info: Constraining chains...
+Info:       10 LCs used to legalise carry chains.
+Info: Checksum: 0xf6290dbf
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    1186/   1280    92%
+Info: 	        ICESTORM_RAM:      12/     16    75%
+Info: 	               SB_IO:      27/     72    37%
+Info: 	               SB_GB:       3/      8    37%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+
+Info: Placed 27 cells based on constraints.
+Info: Creating initial analytic placement for 1012 cells, random placement wirelen = 16413.
+Info:     at initial placer iter 0, wirelen = 651
+Info:     at initial placer iter 1, wirelen = 629
+Info:     at initial placer iter 2, wirelen = 580
+Info:     at initial placer iter 3, wirelen = 629
+Info: Running main analytical placer, max placement attempts per cell = 188498.
+Info:     at iteration #1, type ALL: wirelen solved = 579, spread = 8323, legal = 9342; time = 0.03s
+Info:     at iteration #2, type ALL: wirelen solved = 617, spread = 7845, legal = 8666; time = 0.05s
+Info:     at iteration #3, type ALL: wirelen solved = 632, spread = 7484, legal = 8521; time = 0.04s
+Info:     at iteration #4, type ALL: wirelen solved = 847, spread = 7359, legal = 8742; time = 0.04s
+Info:     at iteration #5, type ALL: wirelen solved = 897, spread = 7430, legal = 8583; time = 0.03s
+Info:     at iteration #6, type ALL: wirelen solved = 929, spread = 7328, legal = 8586; time = 0.04s
+Info:     at iteration #7, type ALL: wirelen solved = 1005, spread = 7284, legal = 8290; time = 0.04s
+Info:     at iteration #8, type ALL: wirelen solved = 1052, spread = 7410, legal = 8538; time = 0.04s
+Info:     at iteration #9, type ALL: wirelen solved = 1169, spread = 7622, legal = 8545; time = 0.04s
+Info:     at iteration #10, type ALL: wirelen solved = 1414, spread = 7358, legal = 8503; time = 0.04s
+Info:     at iteration #11, type ALL: wirelen solved = 1404, spread = 7387, legal = 8144; time = 0.03s
+Info:     at iteration #12, type ALL: wirelen solved = 1529, spread = 7264, legal = 8190; time = 0.03s
+Info:     at iteration #13, type ALL: wirelen solved = 1742, spread = 6751, legal = 7898; time = 0.03s
+Info:     at iteration #14, type ALL: wirelen solved = 1870, spread = 6648, legal = 8154; time = 0.04s
+Info:     at iteration #15, type ALL: wirelen solved = 1943, spread = 6666, legal = 7523; time = 0.03s
+Info:     at iteration #16, type ALL: wirelen solved = 2079, spread = 6377, legal = 7182; time = 0.03s
+Info:     at iteration #17, type ALL: wirelen solved = 2144, spread = 6531, legal = 8122; time = 0.03s
+Info:     at iteration #18, type ALL: wirelen solved = 2408, spread = 6370, legal = 7425; time = 0.03s
+Info:     at iteration #19, type ALL: wirelen solved = 2496, spread = 6424, legal = 7816; time = 0.03s
+Info:     at iteration #20, type ALL: wirelen solved = 2559, spread = 6442, legal = 7216; time = 0.03s
+Info:     at iteration #21, type ALL: wirelen solved = 2637, spread = 6331, legal = 7796; time = 0.03s
+Info: HeAP Placer Time: 1.33s
+Info:   of which solving equations: 0.56s
+Info:   of which spreading cells: 0.06s
+Info:   of which strict legalisation: 0.18s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 709, wirelen = 7182
+Info:   at iteration #5: temp = 0.000000, timing cost = 571, wirelen = 6134
+Info:   at iteration #10: temp = 0.000000, timing cost = 549, wirelen = 5902
+Info:   at iteration #15: temp = 0.000000, timing cost = 482, wirelen = 5800
+Info:   at iteration #20: temp = 0.000000, timing cost = 520, wirelen = 5745
+Info:   at iteration #20: temp = 0.000000, timing cost = 519, wirelen = 5747 
+Info: SA placement time 1.47s
+
+Info: Max frequency for clock 'i_Clk$SB_IO_IN_$glb_clk': 44.62 MHz (PASS at 25.00 MHz)
+
+Info: Max delay <async>                         -> posedge i_Clk$SB_IO_IN_$glb_clk: 1.88 ns
+Info: Max delay posedge i_Clk$SB_IO_IN_$glb_clk -> <async>                        : 3.75 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 4 endpoint(s)
+Info:          + represents [1,4) endpoint(s)
+Info: [ 17588,  18654) |*************************+
+Info: [ 18654,  19720) |*******+
+Info: [ 19720,  20786) |*+
+Info: [ 20786,  21852) |*+
+Info: [ 21852,  22918) |***+
+Info: [ 22918,  23984) |******+
+Info: [ 23984,  25050) |*************+
+Info: [ 25050,  26116) |********+
+Info: [ 26116,  27182) |*****+
+Info: [ 27182,  28248) |****+
+Info: [ 28248,  29314) |***+
+Info: [ 29314,  30380) |******+
+Info: [ 30380,  31446) |***+
+Info: [ 31446,  32512) |+
+Info: [ 32512,  33578) |**+
+Info: [ 33578,  34644) |******+
+Info: [ 34644,  35710) |************************************************+
+Info: [ 35710,  36776) |******************************+
+Info: [ 36776,  37842) |************************************************************ 
+Info: [ 37842,  38908) |**********************************************+
+Info: Checksum: 0x4de18b4f
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 4098 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      284        715 |  284   715 |      3447|       0.35       0.35|
+Info:       2000 |      802       1197 |  518   482 |      3150|       0.33       0.68|
+Info:       3000 |     1173       1826 |  371   629 |      2684|       0.25       0.93|
+Info:       4000 |     1535       2408 |  362   582 |      2240|       0.19       1.12|
+Info:       5000 |     1911       3003 |  376   595 |      1782|       0.19       1.31|
+Info:       6000 |     2462       3449 |  551   446 |      1508|       0.23       1.53|
+Info:       7000 |     3032       3879 |  570   430 |      1293|       0.30       1.83|
+Info:       8000 |     3519       4378 |  487   499 |       928|       0.36       2.20|
+Info:       9000 |     4124       4746 |  605   368 |       775|       0.47       2.67|
+Info:      10000 |     4618       5246 |  494   500 |       498|       0.58       3.25|
+Info:      10959 |     4951       5848 |  333   602 |         0|       0.54       3.79|
+Info: Routing complete.
+Info: Router1 time 3.79s
+Info: Checksum: 0x9133ab39
+
+Info: Critical path report for clock 'i_Clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  2.15  2.15 Source u_ram.mem.0.0_RAM.RDATA_4
+Info:    routing  1.33  3.48 Net u_ram.mem.0.0_RDATA_1[4] (3,3) -> (1,5)
+Info:                          Sink u_ram.mem.0.0_RDATA_6_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  3.79 Source u_ram.mem.0.0_RDATA_6_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  0.59  4.38 Net u_core.u_rf.u_bankA.u_lo_WE_SB_LUT4_O_I2_SB_LUT4_O_I0[0] (1,5) -> (2,4)
+Info:                          Sink u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  4.69 Source u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_O_LC.O
+Info:    routing  0.59  5.28 Net u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2[2] (2,4) -> (2,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  5.60 Source u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_LC.O
+Info:    routing  0.59  6.18 Net u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_O[3] (2,5) -> (2,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  6.50 Source u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_LC.O
+Info:    routing  1.64  8.15 Net u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I2_O_SB_LUT4_I3_1_O[0] (2,5) -> (4,11)
+Info:                          Sink u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC.I2
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  8.52 Source u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_LC.O
+Info:    routing  1.64  10.17 Net u_ram.mem.0.2_RDATA_2_SB_LUT4_I3_O_SB_LUT4_O_1_I2_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O[3] (4,11) -> (5,3)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  10.48 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1_SB_LUT4_I3_O_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  0.59  11.07 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1_SB_LUT4_I3_O_SB_LUT4_O_I3[2] (5,3) -> (5,4)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.I2
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.23  11.30 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  11.30 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,4) -> (5,4)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  11.43 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.20  11.62 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,4) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  11.75 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  11.75 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  11.88 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  11.88 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  12.00 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  12.00 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  12.13 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  12.13 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  12.25 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  12.25 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  12.38 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  12.38 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  12.51 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  12.51 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,5)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  12.63 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.20  12.83 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,5) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  12.95 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  12.95 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI (5,6) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  13.08 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  13.08 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI (5,6) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  13.21 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  13.21 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O[3] (5,6) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.13  13.33 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_LC.COUT
+Info:    routing  0.00  13.33 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO (5,6) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  13.46 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  13.46 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO (5,6) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  13.58 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  13.58 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,6) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  13.71 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  13.71 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,6) -> (5,6)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  13.84 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.20  14.03 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,6) -> (5,7)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  14.16 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.16 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,7) -> (5,7)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  14.28 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.28 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,7) -> (5,7)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  14.41 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.41 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,7) -> (5,7)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  14.54 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.54 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,7) -> (5,7)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  14.66 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.66 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,7) -> (5,7)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  14.79 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.79 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO (5,7) -> (5,7)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.CIN
+Info:                          Defined in:
+Info:                               ./rtl/espino_core/espino_alu.v:86.28-86.53
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.13  14.91 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_CARRY_I1_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_LC.COUT
+Info:    routing  0.00  14.91 Net $nextpnr_ICESTORM_LC_5$I3 (5,7) -> (5,7)
+Info:                          Sink $nextpnr_ICESTORM_LC_5.CIN
+Info:      logic  0.13  15.04 Source $nextpnr_ICESTORM_LC_5.COUT
+Info:    routing  0.46  15.49 Net $nextpnr_ICESTORM_LC_5$COUT (5,7) -> (5,8)
+Info:                          Sink u_ram.mem.0.3_RDATA_2_SB_LUT4_I3_O_SB_LUT4_I2_2_O_SB_LUT4_I2_LC.I3
+Info:      logic  0.31  15.81 Source u_ram.mem.0.3_RDATA_2_SB_LUT4_I3_O_SB_LUT4_I2_2_O_SB_LUT4_I2_LC.O
+Info:    routing  1.33  17.14 Net u_core.u_rf.u_bankA.u_lo_WDATA_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_I0[3] (5,8) -> (6,13)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_LC.I2
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.38  17.52 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_LC.O
+Info:    routing  0.59  18.11 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_O_SB_LUT4_O_I3_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_CARRY_CI_CO_SB_LUT4_I3_O_SB_LUT4_I3_O[1] (6,13) -> (7,13)
+Info:                          Sink u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  18.42 Source u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_O_LC.O
+Info:    routing  1.27  19.69 Net u_ram.mem.0.2_RDATA_7_SB_LUT4_I2_O_SB_LUT4_I1_1_O_SB_LUT4_I2_I3_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_LUT4_I3_O_SB_LUT4_I3_O_SB_LUT4_I3_O[2] (7,13) -> (11,12)
+Info:                          Sink u_ram.mem.1.1_RDATA_8_SB_DFFER_Q_E_SB_LUT4_O_I3_SB_LUT4_I1_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  20.01 Source u_ram.mem.1.1_RDATA_8_SB_DFFER_Q_E_SB_LUT4_O_I3_SB_LUT4_I1_LC.O
+Info:    routing  1.13  21.14 Net i_SPI_CS_n_SB_DFFS_D_Q_SB_DFFS_D_Q_SB_DFFER_Q_D_SB_LUT4_O_I3_SB_CARRY_CO_CI_SB_CARRY_CO_I1_SB_LUT4_I2_O_SB_LUT4_I3_O[3] (11,12) -> (11,6)
+Info:                          Sink u_ram.mem.1.0_RDATA_SB_LUT4_I3_O_SB_DFFER_Q_E_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.31  21.45 Source u_ram.mem.1.0_RDATA_SB_LUT4_I3_O_SB_DFFER_Q_E_SB_LUT4_O_LC.O
+Info:    routing  1.93  23.39 Net u_ram.mem.1.0_RDATA_SB_LUT4_I3_O_SB_DFFER_Q_E (11,6) -> (12,5)
+Info:                          Sink i_SPI_MOSI_SB_DFFR_D_Q_SB_DFFR_D_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_Q_SB_LUT4_I2_LC.CEN
+Info:      setup  0.10  23.49 Source i_SPI_MOSI_SB_DFFR_D_Q_SB_DFFR_D_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_1_Q_SB_DFFER_D_Q_SB_LUT4_I2_LC.CEN
+Info: 9.22 ns logic, 14.27 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge i_Clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source i_SPI_SCLK$sb_io.D_IN_0
+Info:    routing  1.59  1.59 Net i_SPI_SCLK$SB_IO_IN (13,8) -> (12,4)
+Info:                          Sink i_SPI_SCLK_SB_DFFR_D_DFFLC.I0
+Info:                          Defined in:
+Info:                               ./rtl/pochoco_spi_slave.v:24.22-24.32
+Info:      setup  0.47  2.06 Source i_SPI_SCLK_SB_DFFR_D_DFFLC.I0
+Info: 0.47 ns logic, 1.59 ns routing
+
+Info: Critical path report for cross-domain path 'posedge i_Clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  0.54  0.54 Source i_SPI_MOSI_SB_DFFR_D_Q_SB_DFFR_D_Q_SB_DFFER_D_1_Q_SB_DFFER_D_Q_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_DFFER_E_Q_SB_DFFER_Q_2_DFFLC.O
+Info:    routing  1.27  1.81 Net i_SPI_MOSI_SB_DFFR_D_Q_SB_DFFR_D_Q_SB_DFFER_D_1_Q_SB_DFFER_D_Q_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_DFFER_E_Q[0] (7,16) -> (1,16)
+Info:                          Sink o_Segment2_C_SB_LUT4_O_LC.I0
+Info:                          Defined in:
+Info:                               /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.45  2.26 Source o_Segment2_C_SB_LUT4_O_LC.O
+Info:    routing  1.64  3.91 Net o_Segment2_C$SB_IO_OUT (1,16) -> (3,17)
+Info:                          Sink o_Segment2_C$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               ./rtl/pochoco_soc.v:35.49-35.61
+Info: 0.99 ns logic, 2.92 ns routing
+
+Info: Max frequency for clock 'i_Clk$SB_IO_IN_$glb_clk': 42.58 MHz (PASS at 25.00 MHz)
+
+Info: Max delay <async>                         -> posedge i_Clk$SB_IO_IN_$glb_clk: 2.06 ns
+Info: Max delay posedge i_Clk$SB_IO_IN_$glb_clk -> <async>                        : 3.91 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 5 endpoint(s)
+Info:          + represents [1,5) endpoint(s)
+Info: [ 16514,  17627) |********+
+Info: [ 17627,  18740) |*********+
+Info: [ 18740,  19853) |*******+
+Info: [ 19853,  20966) |*+
+Info: [ 20966,  22079) |*+
+Info: [ 22079,  23192) |**+
+Info: [ 23192,  24305) |************+
+Info: [ 24305,  25418) |**+
+Info: [ 25418,  26531) |*+
+Info: [ 26531,  27644) |+
+Info: [ 27644,  28757) |****************+
+Info: [ 28757,  29870) |+
+Info: [ 29870,  30983) |***+
+Info: [ 30983,  32096) | 
+Info: [ 32096,  33209) |*+
+Info: [ 33209,  34322) |**+
+Info: [ 34322,  35435) |****************+
+Info: [ 35435,  36548) |********************************************+
+Info: [ 36548,  37661) |********************+
+Info: [ 37661,  38774) |************************************************************ 
+2 warnings, 0 errors
+
+Info: Program finished normally.

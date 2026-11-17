@@ -1,0 +1,9 @@
+variante=shift_full
+asm=-D USE_SHIFT=1 -D USE_EMA=0
+chparam=-set Shifter 1 -set EmaInsn 0
+sb_lut4=1288
+icestorm_lc=1453
+bram=12
+fmax_mhz=
+timing_25mhz=NO_PNR
+palabras_imagen=209

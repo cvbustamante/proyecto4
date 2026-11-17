@@ -1,0 +1,9 @@
+variante=shift
+asm=-D USE_SHIFT=1 -D USE_EMA=0
+chparam=-set Shifter 2 -set EmaInsn 0
+sb_lut4=1016
+icestorm_lc=1184
+bram=12
+fmax_mhz=44.95
+timing_25mhz=PASS
+palabras_imagen=209

@@ -1,0 +1,2616 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.70+286 (git sha1 63eecf3dd, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Running command `read_verilog ./rtl/pochoco_periph.v ./rtl/pochoco_ram.v ./rtl/pochoco_soc.v ./rtl/pochoco_spi_slave.v ./rtl/espino_core/espino_alu.v ./rtl/espino_core/espino_controller.v ./rtl/espino_core/espino_core.v ./rtl/espino_core/espino_decoder.v ./rtl/espino_core/espino_id_stage.v ./rtl/espino_core/espino_if_stage.v ./rtl/espino_core/espino_load_store_unit.v ./rtl/espino_core/espino_register_file.v; chparam -set MemFile "sw/echo.hex"  pochoco_soc; synth_ice40 -top pochoco_soc -json build/echo_base/pochoco_soc.json; tee -o results/echo_base/yosys_stat.txt stat' --
+
+1. Executing Verilog-2005 frontend: ./rtl/pochoco_periph.v
+Parsing Verilog input from `./rtl/pochoco_periph.v' to AST representation.
+Generating RTLIL representation for module `\pochoco_periph'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: ./rtl/pochoco_ram.v
+Parsing Verilog input from `./rtl/pochoco_ram.v' to AST representation.
+Generating RTLIL representation for module `\pochoco_ram'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: ./rtl/pochoco_soc.v
+Parsing Verilog input from `./rtl/pochoco_soc.v' to AST representation.
+Generating RTLIL representation for module `\pochoco_soc'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: ./rtl/pochoco_spi_slave.v
+Parsing Verilog input from `./rtl/pochoco_spi_slave.v' to AST representation.
+Generating RTLIL representation for module `\pochoco_spi_slave'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_alu.v
+Parsing Verilog input from `./rtl/espino_core/espino_alu.v' to AST representation.
+Generating RTLIL representation for module `\espino_alu'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_controller.v
+Parsing Verilog input from `./rtl/espino_core/espino_controller.v' to AST representation.
+Generating RTLIL representation for module `\espino_controller'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_core.v
+Parsing Verilog input from `./rtl/espino_core/espino_core.v' to AST representation.
+Generating RTLIL representation for module `\espino_core'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_decoder.v
+Parsing Verilog input from `./rtl/espino_core/espino_decoder.v' to AST representation.
+Generating RTLIL representation for module `\espino_decoder'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_id_stage.v
+Parsing Verilog input from `./rtl/espino_core/espino_id_stage.v' to AST representation.
+Generating RTLIL representation for module `\espino_id_stage'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_if_stage.v
+Parsing Verilog input from `./rtl/espino_core/espino_if_stage.v' to AST representation.
+Generating RTLIL representation for module `\espino_if_stage'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_load_store_unit.v
+Parsing Verilog input from `./rtl/espino_core/espino_load_store_unit.v' to AST representation.
+Generating RTLIL representation for module `\espino_load_store_unit'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: ./rtl/espino_core/espino_register_file.v
+Parsing Verilog input from `./rtl/espino_core/espino_register_file.v' to AST representation.
+Generating RTLIL representation for module `\espino_regbank32'.
+Generating RTLIL representation for module `\espino_register_file'.
+Successfully finished Verilog frontend.
+Parameter \MemFile = 88'0111001101110111001011110110010101100011011010000110111100101110011010000110010101111000
+
+13. Executing AST frontend in derive mode using pre-parsed AST for module `\pochoco_soc'.
+Parameter \MemFile = 88'0111001101110111001011110110010101100011011010000110111100101110011010000110010101111000
+Generating RTLIL representation for module `$paramod$a143631e69a910dee46039b8c8cb69e9f0cf8232\pochoco_soc'.
+
+14. Executing SYNTH_ICE40 pass.
+
+14.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v' to AST representation.
+Generating RTLIL representation for module `\SB_IO'.
+Generating RTLIL representation for module `\SB_GB_IO'.
+Generating RTLIL representation for module `\SB_GB'.
+Generating RTLIL representation for module `\SB_LUT4'.
+Generating RTLIL representation for module `\SB_CARRY'.
+Generating RTLIL representation for module `\SB_DFF'.
+Generating RTLIL representation for module `\SB_DFFE'.
+Generating RTLIL representation for module `\SB_DFFSR'.
+Generating RTLIL representation for module `\SB_DFFR'.
+Generating RTLIL representation for module `\SB_DFFSS'.
+Generating RTLIL representation for module `\SB_DFFS'.
+Generating RTLIL representation for module `\SB_DFFESR'.
+Generating RTLIL representation for module `\SB_DFFER'.
+Generating RTLIL representation for module `\SB_DFFESS'.
+Generating RTLIL representation for module `\SB_DFFES'.
+Generating RTLIL representation for module `\SB_DFFN'.
+Generating RTLIL representation for module `\SB_DFFNE'.
+Generating RTLIL representation for module `\SB_DFFNSR'.
+Generating RTLIL representation for module `\SB_DFFNR'.
+Generating RTLIL representation for module `\SB_DFFNSS'.
+Generating RTLIL representation for module `\SB_DFFNS'.
+Generating RTLIL representation for module `\SB_DFFNESR'.
+Generating RTLIL representation for module `\SB_DFFNER'.
+Generating RTLIL representation for module `\SB_DFFNESS'.
+Generating RTLIL representation for module `\SB_DFFNES'.
+Generating RTLIL representation for module `\SB_RAM40_4K'.
+Generating RTLIL representation for module `\SB_RAM40_4KNR'.
+Generating RTLIL representation for module `\SB_RAM40_4KNW'.
+Generating RTLIL representation for module `\SB_RAM40_4KNRNW'.
+Generating RTLIL representation for module `\ICESTORM_LC'.
+Generating RTLIL representation for module `\SB_PLL40_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2F_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_2F_PAD'.
+Generating RTLIL representation for module `\SB_WARMBOOT'.
+Generating RTLIL representation for module `\SB_SPRAM256KA'.
+Generating RTLIL representation for module `\SB_HFOSC'.
+Generating RTLIL representation for module `\SB_LFOSC'.
+Generating RTLIL representation for module `\SB_RGBA_DRV'.
+Generating RTLIL representation for module `\SB_LED_DRV_CUR'.
+Generating RTLIL representation for module `\SB_RGB_DRV'.
+Generating RTLIL representation for module `\SB_I2C'.
+Generating RTLIL representation for module `\SB_SPI'.
+Generating RTLIL representation for module `\SB_LEDDA_IP'.
+Generating RTLIL representation for module `\SB_FILTER_50NS'.
+Generating RTLIL representation for module `\SB_IO_I3C'.
+Generating RTLIL representation for module `\SB_IO_OD'.
+Generating RTLIL representation for module `\SB_MAC16'.
+Generating RTLIL representation for module `\ICESTORM_RAM'.
+Successfully finished Verilog frontend.
+
+14.2. Executing HIERARCHY pass (managing design hierarchy).
+
+14.2.1. Analyzing design hierarchy..
+Top module:  \pochoco_soc
+Used module:     \pochoco_spi_slave
+Used module:     \pochoco_periph
+Used module:     \pochoco_ram
+Used module:     \espino_core
+Used module:         \espino_controller
+Used module:         \espino_load_store_unit
+Used module:         \espino_register_file
+Used module:             \espino_regbank32
+Used module:         \espino_id_stage
+Used module:             \espino_alu
+Used module:             \espino_decoder
+Used module:         \espino_if_stage
+Parameter \NumWords = 512
+Parameter \MemFile = 88'0111001101110111001011110110010101100011011010000110111100101110011010000110010101111000
+
+14.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\pochoco_ram'.
+Parameter \NumWords = 512
+Parameter \MemFile = 88'0111001101110111001011110110010101100011011010000110111100101110011010000110010101111000
+Generating RTLIL representation for module `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram'.
+Parameter \BootAddr = 0
+
+14.2.3. Executing AST frontend in derive mode using pre-parsed AST for module `\espino_core'.
+Parameter \BootAddr = 0
+Generating RTLIL representation for module `$paramod\espino_core\BootAddr=32'00000000000000000000000000000000'.
+Parameter \BootAddr = 0
+
+14.2.4. Executing AST frontend in derive mode using pre-parsed AST for module `\espino_if_stage'.
+Parameter \BootAddr = 0
+Generating RTLIL representation for module `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000'.
+
+14.2.5. Analyzing design hierarchy..
+Top module:  \pochoco_soc
+Used module:     \pochoco_spi_slave
+Used module:     \pochoco_periph
+Used module:     $paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram
+Used module:     $paramod\espino_core\BootAddr=32'00000000000000000000000000000000
+Used module:         \espino_controller
+Used module:         \espino_load_store_unit
+Used module:         \espino_register_file
+Used module:             \espino_regbank32
+Used module:         \espino_id_stage
+Used module:             \espino_alu
+Used module:             \espino_decoder
+Used module:         \espino_if_stage
+Parameter \BootAddr = 0
+Found cached RTLIL representation for module `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000'.
+
+14.2.6. Analyzing design hierarchy..
+Top module:  \pochoco_soc
+Used module:     \pochoco_spi_slave
+Used module:     \pochoco_periph
+Used module:     $paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram
+Used module:     $paramod\espino_core\BootAddr=32'00000000000000000000000000000000
+Used module:         \espino_controller
+Used module:         \espino_load_store_unit
+Used module:         \espino_register_file
+Used module:             \espino_regbank32
+Used module:         \espino_id_stage
+Used module:             \espino_alu
+Used module:             \espino_decoder
+Used module:         $paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000
+
+14.2.7. Analyzing design hierarchy..
+Top module:  \pochoco_soc
+Used module:     \pochoco_spi_slave
+Used module:     \pochoco_periph
+Used module:     $paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram
+Used module:     $paramod\espino_core\BootAddr=32'00000000000000000000000000000000
+Used module:         \espino_controller
+Used module:         \espino_load_store_unit
+Used module:         \espino_register_file
+Used module:             \espino_regbank32
+Used module:         \espino_id_stage
+Used module:             \espino_alu
+Used module:             \espino_decoder
+Used module:         $paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000
+Removing unused module `\espino_if_stage'.
+Removing unused module `\espino_core'.
+Removing unused module `\pochoco_ram'.
+Removed 3 unused modules.
+
+14.3. Executing PROC pass (convert processes to netlists).
+
+14.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:35$proc$673'.
+Removing empty process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:35$proc$673'.
+Cleaned up 1 empty switch.
+
+14.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_load_store_unit.v:80$proc$216 in module espino_load_store_unit.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_load_store_unit.v:68$proc$213 in module espino_load_store_unit.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_load_store_unit.v:59$proc$210 in module espino_load_store_unit.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_load_store_unit.v:48$proc$204 in module espino_load_store_unit.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_load_store_unit.v:43$proc$201 in module espino_load_store_unit.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_if_stage.v:37$proc$677 in module $paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_id_stage.v:143$proc$188 in module espino_id_stage.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_id_stage.v:107$proc$176 in module espino_id_stage.
+Marked 2 switch rules as full_case in process $./rtl/espino_core/espino_id_stage.v:66$proc$174 in module espino_id_stage.
+Removed 2 dead cases from process $./rtl/espino_core/espino_decoder.v:102$proc$166 in module espino_decoder.
+Marked 9 switch rules as full_case in process $./rtl/espino_core/espino_decoder.v:102$proc$166 in module espino_decoder.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_alu.v:63$proc$151 in module espino_alu.
+Marked 1 switch rules as full_case in process $./rtl/espino_core/espino_alu.v:50$proc$147 in module espino_alu.
+Marked 2 switch rules as full_case in process $./rtl/pochoco_spi_slave.v:115$proc$142 in module pochoco_spi_slave.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_spi_slave.v:110$proc$138 in module pochoco_spi_slave.
+Marked 2 switch rules as full_case in process $./rtl/pochoco_spi_slave.v:98$proc$136 in module pochoco_spi_slave.
+Marked 2 switch rules as full_case in process $./rtl/pochoco_spi_slave.v:75$proc$130 in module pochoco_spi_slave.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_spi_slave.v:45$proc$117 in module pochoco_spi_slave.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_soc.v:94$proc$237 in module pochoco_soc.
+Marked 5 switch rules as full_case in process $./rtl/pochoco_ram.v:47$proc$633 in module $paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.
+Removed 1 dead cases from process $./rtl/pochoco_periph.v:144$proc$37 in module pochoco_periph.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_periph.v:144$proc$37 in module pochoco_periph.
+Removed 1 dead cases from process $./rtl/pochoco_periph.v:143$proc$32 in module pochoco_periph.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_periph.v:143$proc$32 in module pochoco_periph.
+Marked 2 switch rules as full_case in process $./rtl/pochoco_periph.v:146$proc$28 in module pochoco_periph.
+Marked 3 switch rules as full_case in process $./rtl/pochoco_periph.v:95$proc$20 in module pochoco_periph.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_periph.v:85$proc$14 in module pochoco_periph.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_periph.v:78$proc$11 in module pochoco_periph.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_periph.v:66$proc$9 in module pochoco_periph.
+Marked 1 switch rules as full_case in process $./rtl/pochoco_periph.v:49$proc$6 in module pochoco_periph.
+Removed a total of 4 dead cases.
+
+14.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 8 redundant assignments.
+Promoted 44 assignments to connections.
+
+14.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\pochoco_soc.$./rtl/pochoco_soc.v:50$proc$246'.
+  Set init value: \por_core_cnt = 8'00000000
+Found init rule in `\pochoco_soc.$./rtl/pochoco_soc.v:43$proc$245'.
+  Set init value: \por_cnt = 4'0000
+
+14.3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_ni in `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:48$proc$204'.
+Found async reset \rst_ni in `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.$./rtl/espino_core/espino_if_stage.v:37$proc$677'.
+Found async reset \rst_ni in `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:66$proc$174'.
+Found async reset \rst_ni in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:115$proc$142'.
+Found async reset \rst_ni in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:110$proc$138'.
+Found async reset \rst_ni in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:98$proc$136'.
+Found async reset \rst_ni in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:75$proc$130'.
+Found async reset \rst_ni in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:45$proc$117'.
+Found async reset \rst_ni in `\pochoco_soc.$./rtl/pochoco_soc.v:94$proc$237'.
+Found async reset \rst_ni in `\pochoco_periph.$./rtl/pochoco_periph.v:146$proc$28'.
+Found async reset \rst_ni in `\pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+Found async reset \rst_ni in `\pochoco_periph.$./rtl/pochoco_periph.v:85$proc$14'.
+Found async reset \rst_ni in `\pochoco_periph.$./rtl/pochoco_periph.v:78$proc$11'.
+Found async reset \rst_ni in `\pochoco_periph.$./rtl/pochoco_periph.v:66$proc$9'.
+Found async reset \rst_ni in `\pochoco_periph.$./rtl/pochoco_periph.v:49$proc$6'.
+
+14.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 2 switches.
+<suppressed ~49 debug messages>
+
+14.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:80$proc$216'.
+     1/1: $1\rdata_o[31:0]
+Creating decoders for process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:68$proc$213'.
+     1/1: $1\data_wdata_o[31:0]
+Creating decoders for process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:59$proc$210'.
+     1/1: $1\data_be_o[3:0]
+Creating decoders for process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:48$proc$204'.
+     1/1: $0\busy_q[0:0]
+Creating decoders for process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:43$proc$201'.
+     1/1: $1\busy_d[0:0]
+Creating decoders for process `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.$./rtl/espino_core/espino_if_stage.v:37$proc$677'.
+     1/3: $0\valid_q[0:0]
+     2/3: $0\pc_id_q[31:0]
+     3/3: $0\pc_q[31:0]
+Creating decoders for process `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:143$proc$188'.
+     1/1: $1\rf_wdata_o[31:0]
+Creating decoders for process `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:107$proc$176'.
+     1/1: $1\operand_a[31:0]
+Creating decoders for process `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:66$proc$174'.
+     1/1: $0\ops_valid_q[0:0]
+Creating decoders for process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+     1/29: $9\illegal_insn_o[0:0]
+     2/29: $8\illegal_insn_o[0:0]
+     3/29: $7\illegal_insn_o[0:0]
+     4/29: $4\alu_operator_o[3:0]
+     5/29: $6\illegal_insn_o[0:0]
+     6/29: $3\lsu_type_o[1:0]
+     7/29: $5\illegal_insn_o[0:0]
+     8/29: $2\lsu_sign_o[0:0]
+     9/29: $2\lsu_type_o[1:0]
+    10/29: $4\illegal_insn_o[0:0]
+    11/29: $3\alu_operator_o[3:0]
+    12/29: $3\illegal_insn_o[0:0]
+    13/29: $2\alu_operator_o[3:0]
+    14/29: $2\illegal_insn_o[0:0]
+    15/29: $1\rf_we_o[0:0]
+    16/29: $1\imm_operand_o[31:0]
+    17/29: $1\alu_op_a_sel_o[1:0]
+    18/29: $1\is_jalr_o[0:0]
+    19/29: $1\is_jal_o[0:0]
+    20/29: $1\is_branch_o[0:0]
+    21/29: $1\rf_wd_sel_o[1:0]
+    22/29: $1\imm_target_o[31:0]
+    23/29: $1\alu_op_b_sel_o[0:0]
+    24/29: $1\alu_operator_o[3:0]
+    25/29: $1\illegal_insn_o[0:0]
+    26/29: $1\lsu_sign_o[0:0]
+    27/29: $1\lsu_type_o[1:0]
+    28/29: $1\lsu_we_o[0:0]
+    29/29: $1\lsu_req_o[0:0]
+Creating decoders for process `\espino_alu.$./rtl/espino_core/espino_alu.v:63$proc$151'.
+     1/1: $1\result_o[31:0]
+Creating decoders for process `\espino_alu.$./rtl/espino_core/espino_alu.v:50$proc$147'.
+     1/1: $1\cmp_result_o[0:0]
+Creating decoders for process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:115$proc$142'.
+     1/1: $0\rdata_o[31:0]
+Creating decoders for process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:110$proc$138'.
+     1/1: $0\tx_hold[7:0]
+Creating decoders for process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:98$proc$136'.
+     1/2: $0\new_price_q[0:0]
+     2/2: $0\price_q[7:0]
+Creating decoders for process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:75$proc$130'.
+     1/3: $0\bit_cnt[3:0]
+     2/3: $0\tx_shift[7:0]
+     3/3: $0\rx_shift[7:0]
+Creating decoders for process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:45$proc$117'.
+     1/3: $0\cs_sync[2:0]
+     2/3: $0\mosi_sync[2:0]
+     3/3: $0\sclk_sync[2:0]
+Creating decoders for process `\pochoco_soc.$./rtl/pochoco_soc.v:50$proc$246'.
+Creating decoders for process `\pochoco_soc.$./rtl/pochoco_soc.v:43$proc$245'.
+Creating decoders for process `\pochoco_soc.$./rtl/pochoco_soc.v:94$proc$237'.
+     1/2: $0\rd_is_spi[0:0]
+     2/2: $0\rd_is_per[0:0]
+Creating decoders for process `\pochoco_soc.$./rtl/pochoco_soc.v:52$proc$226'.
+     1/1: $0\por_core_cnt[7:0]
+Creating decoders for process `\pochoco_soc.$./rtl/pochoco_soc.v:45$proc$222'.
+     1/1: $0\por_cnt[3:0]
+Creating decoders for process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+     1/24: $2$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$670
+     2/24: $2$memwr$\mem$./rtl/pochoco_ram.v:52$630_DATA[31:0]$669
+     3/24: $2$memwr$\mem$./rtl/pochoco_ram.v:52$630_ADDR[8:0]$668
+     4/24: $2$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$667
+     5/24: $2$memwr$\mem$./rtl/pochoco_ram.v:51$629_DATA[31:0]$666
+     6/24: $2$memwr$\mem$./rtl/pochoco_ram.v:51$629_ADDR[8:0]$665
+     7/24: $2$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$664
+     8/24: $2$memwr$\mem$./rtl/pochoco_ram.v:50$628_DATA[31:0]$663
+     9/24: $2$memwr$\mem$./rtl/pochoco_ram.v:50$628_ADDR[8:0]$662
+    10/24: $2$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$661
+    11/24: $2$memwr$\mem$./rtl/pochoco_ram.v:49$627_DATA[31:0]$660
+    12/24: $2$memwr$\mem$./rtl/pochoco_ram.v:49$627_ADDR[8:0]$659
+    13/24: $1$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$658
+    14/24: $1$memwr$\mem$./rtl/pochoco_ram.v:52$630_DATA[31:0]$657
+    15/24: $1$memwr$\mem$./rtl/pochoco_ram.v:52$630_ADDR[8:0]$656
+    16/24: $1$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$655
+    17/24: $1$memwr$\mem$./rtl/pochoco_ram.v:51$629_DATA[31:0]$654
+    18/24: $1$memwr$\mem$./rtl/pochoco_ram.v:51$629_ADDR[8:0]$653
+    19/24: $1$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$652
+    20/24: $1$memwr$\mem$./rtl/pochoco_ram.v:50$628_DATA[31:0]$651
+    21/24: $1$memwr$\mem$./rtl/pochoco_ram.v:50$628_ADDR[8:0]$650
+    22/24: $1$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$649
+    23/24: $1$memwr$\mem$./rtl/pochoco_ram.v:49$627_DATA[31:0]$648
+    24/24: $1$memwr$\mem$./rtl/pochoco_ram.v:49$627_ADDR[8:0]$647
+Creating decoders for process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:43$proc$631'.
+     1/1: $0\a_rdata_o[31:0]
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:144$proc$37'.
+     1/1: $1\hex2seg$func$./rtl/pochoco_periph.v:144$4.$result[6:0]$41
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:143$proc$32'.
+     1/1: $1\hex2seg$func$./rtl/pochoco_periph.v:143$3.$result[6:0]$36
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:146$proc$28'.
+     1/1: $0\rdata_o[31:0]
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+     1/4: $0\midiendo_q[0:0]
+     2/4: $0\worst_q[17:0]
+     3/4: $0\last_q[17:0]
+     4/4: $0\lat_q[17:0]
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:85$proc$14'.
+     1/1: $0\ret_q[31:0]
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:78$proc$11'.
+     1/1: $0\cyc_q[31:0]
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:66$proc$9'.
+     1/2: $0\btn_sync_q[3:0]
+     2/2: $0\btn_meta_q[3:0]
+Creating decoders for process `\pochoco_periph.$./rtl/pochoco_periph.v:49$proc$6'.
+     1/2: $0\digit_q[7:0]
+     2/2: $0\led_q[3:0]
+
+14.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\espino_load_store_unit.\rdata_o' from process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:80$proc$216'.
+No latch inferred for signal `\espino_load_store_unit.\data_wdata_o' from process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:68$proc$213'.
+No latch inferred for signal `\espino_load_store_unit.\data_be_o' from process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:59$proc$210'.
+No latch inferred for signal `\espino_load_store_unit.\busy_d' from process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:43$proc$201'.
+No latch inferred for signal `\espino_id_stage.\rf_wdata_o' from process `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:143$proc$188'.
+No latch inferred for signal `\espino_id_stage.\operand_a' from process `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:107$proc$176'.
+No latch inferred for signal `\espino_decoder.\rf_we_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\lsu_req_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\lsu_we_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\lsu_type_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\lsu_sign_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\illegal_insn_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\alu_operator_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\alu_op_a_sel_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\alu_op_b_sel_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\imm_operand_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\imm_target_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\rf_wd_sel_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\is_branch_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\is_jal_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_decoder.\is_jalr_o' from process `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+No latch inferred for signal `\espino_alu.\result_o' from process `\espino_alu.$./rtl/espino_core/espino_alu.v:63$proc$151'.
+No latch inferred for signal `\espino_alu.\cmp_result_o' from process `\espino_alu.$./rtl/espino_core/espino_alu.v:50$proc$147'.
+No latch inferred for signal `\pochoco_periph.\hex2seg$func$./rtl/pochoco_periph.v:144$2.$result' from process `\pochoco_periph.$./rtl/pochoco_periph.v:144$proc$37'.
+No latch inferred for signal `\pochoco_periph.\hex2seg$func$./rtl/pochoco_periph.v:143$1.$result' from process `\pochoco_periph.$./rtl/pochoco_periph.v:143$proc$32'.
+
+14.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\espino_load_store_unit.\busy_q' using process `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:48$proc$204'.
+  created $adff cell `$procdff$1285' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.\pc_q' using process `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.$./rtl/espino_core/espino_if_stage.v:37$proc$677'.
+  created $adff cell `$procdff$1290' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.\pc_id_q' using process `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.$./rtl/espino_core/espino_if_stage.v:37$proc$677'.
+  created $adff cell `$procdff$1295' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.\valid_q' using process `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.$./rtl/espino_core/espino_if_stage.v:37$proc$677'.
+  created $adff cell `$procdff$1300' with positive edge clock and positive level reset.
+Creating register for signal `\espino_id_stage.\ops_valid_q' using process `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:66$proc$174'.
+  created $adff cell `$procdff$1305' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\rdata_o' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:115$proc$142'.
+  created $adff cell `$procdff$1310' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\tx_hold' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:110$proc$138'.
+  created $adff cell `$procdff$1315' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\price_q' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:98$proc$136'.
+  created $adff cell `$procdff$1320' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\new_price_q' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:98$proc$136'.
+  created $adff cell `$procdff$1325' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\rx_shift' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:75$proc$130'.
+  created $adff cell `$procdff$1330' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\tx_shift' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:75$proc$130'.
+  created $adff cell `$procdff$1335' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\bit_cnt' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:75$proc$130'.
+  created $adff cell `$procdff$1340' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\sclk_sync' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:45$proc$117'.
+  created $adff cell `$procdff$1345' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\mosi_sync' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:45$proc$117'.
+  created $adff cell `$procdff$1350' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_spi_slave.\cs_sync' using process `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:45$proc$117'.
+  created $adff cell `$procdff$1355' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_soc.\rd_is_per' using process `\pochoco_soc.$./rtl/pochoco_soc.v:94$proc$237'.
+  created $adff cell `$procdff$1360' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_soc.\rd_is_spi' using process `\pochoco_soc.$./rtl/pochoco_soc.v:94$proc$237'.
+  created $adff cell `$procdff$1365' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_soc.\por_core_cnt' using process `\pochoco_soc.$./rtl/pochoco_soc.v:52$proc$226'.
+  created $dff cell `$procdff$1366' with positive edge clock.
+Creating register for signal `\pochoco_soc.\por_cnt' using process `\pochoco_soc.$./rtl/pochoco_soc.v:45$proc$222'.
+  created $dff cell `$procdff$1367' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.\b_rdata_o' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1368' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:49$627_ADDR' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1369' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:49$627_DATA' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1370' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1371' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:50$628_ADDR' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1372' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:50$628_DATA' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1373' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1374' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:51$629_ADDR' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1375' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:51$629_DATA' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1376' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1377' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:52$630_ADDR' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1378' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:52$630_DATA' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1379' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+  created $dff cell `$procdff$1380' with positive edge clock.
+Creating register for signal `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.\a_rdata_o' using process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:43$proc$631'.
+  created $dff cell `$procdff$1381' with positive edge clock.
+Creating register for signal `\pochoco_periph.\rdata_o' using process `\pochoco_periph.$./rtl/pochoco_periph.v:146$proc$28'.
+  created $adff cell `$procdff$1386' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\lat_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+  created $adff cell `$procdff$1391' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\last_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+  created $adff cell `$procdff$1396' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\worst_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+  created $adff cell `$procdff$1401' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\midiendo_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+  created $adff cell `$procdff$1406' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\ret_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:85$proc$14'.
+  created $adff cell `$procdff$1411' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\cyc_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:78$proc$11'.
+  created $adff cell `$procdff$1416' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\btn_meta_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:66$proc$9'.
+  created $adff cell `$procdff$1421' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\btn_sync_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:66$proc$9'.
+  created $adff cell `$procdff$1426' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\led_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:49$proc$6'.
+  created $adff cell `$procdff$1431' with positive edge clock and positive level reset.
+Creating register for signal `\pochoco_periph.\digit_q' using process `\pochoco_periph.$./rtl/pochoco_periph.v:49$proc$6'.
+  created $adff cell `$procdff$1436' with positive edge clock and positive level reset.
+
+14.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:80$proc$216'.
+Removing empty process `espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:80$proc$216'.
+Found and cleaned up 1 empty switch in `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:68$proc$213'.
+Removing empty process `espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:68$proc$213'.
+Found and cleaned up 1 empty switch in `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:59$proc$210'.
+Removing empty process `espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:59$proc$210'.
+Removing empty process `espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:48$proc$204'.
+Found and cleaned up 1 empty switch in `\espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:43$proc$201'.
+Removing empty process `espino_load_store_unit.$./rtl/espino_core/espino_load_store_unit.v:43$proc$201'.
+Found and cleaned up 1 empty switch in `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.$./rtl/espino_core/espino_if_stage.v:37$proc$677'.
+Removing empty process `$paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.$./rtl/espino_core/espino_if_stage.v:37$proc$677'.
+Found and cleaned up 1 empty switch in `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:143$proc$188'.
+Removing empty process `espino_id_stage.$./rtl/espino_core/espino_id_stage.v:143$proc$188'.
+Found and cleaned up 1 empty switch in `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:107$proc$176'.
+Removing empty process `espino_id_stage.$./rtl/espino_core/espino_id_stage.v:107$proc$176'.
+Found and cleaned up 1 empty switch in `\espino_id_stage.$./rtl/espino_core/espino_id_stage.v:66$proc$174'.
+Removing empty process `espino_id_stage.$./rtl/espino_core/espino_id_stage.v:66$proc$174'.
+Found and cleaned up 9 empty switches in `\espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+Removing empty process `espino_decoder.$./rtl/espino_core/espino_decoder.v:102$proc$166'.
+Found and cleaned up 1 empty switch in `\espino_alu.$./rtl/espino_core/espino_alu.v:63$proc$151'.
+Removing empty process `espino_alu.$./rtl/espino_core/espino_alu.v:63$proc$151'.
+Found and cleaned up 1 empty switch in `\espino_alu.$./rtl/espino_core/espino_alu.v:50$proc$147'.
+Removing empty process `espino_alu.$./rtl/espino_core/espino_alu.v:50$proc$147'.
+Found and cleaned up 2 empty switches in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:115$proc$142'.
+Removing empty process `pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:115$proc$142'.
+Found and cleaned up 1 empty switch in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:110$proc$138'.
+Removing empty process `pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:110$proc$138'.
+Found and cleaned up 3 empty switches in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:98$proc$136'.
+Removing empty process `pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:98$proc$136'.
+Found and cleaned up 4 empty switches in `\pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:75$proc$130'.
+Removing empty process `pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:75$proc$130'.
+Removing empty process `pochoco_spi_slave.$./rtl/pochoco_spi_slave.v:45$proc$117'.
+Removing empty process `pochoco_soc.$./rtl/pochoco_soc.v:50$proc$246'.
+Removing empty process `pochoco_soc.$./rtl/pochoco_soc.v:43$proc$245'.
+Found and cleaned up 1 empty switch in `\pochoco_soc.$./rtl/pochoco_soc.v:94$proc$237'.
+Removing empty process `pochoco_soc.$./rtl/pochoco_soc.v:94$proc$237'.
+Found and cleaned up 1 empty switch in `\pochoco_soc.$./rtl/pochoco_soc.v:52$proc$226'.
+Removing empty process `pochoco_soc.$./rtl/pochoco_soc.v:52$proc$226'.
+Found and cleaned up 1 empty switch in `\pochoco_soc.$./rtl/pochoco_soc.v:45$proc$222'.
+Removing empty process `pochoco_soc.$./rtl/pochoco_soc.v:45$proc$222'.
+Found and cleaned up 5 empty switches in `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+Removing empty process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:47$proc$633'.
+Found and cleaned up 1 empty switch in `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:43$proc$631'.
+Removing empty process `$paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.$./rtl/pochoco_ram.v:43$proc$631'.
+Found and cleaned up 1 empty switch in `\pochoco_periph.$./rtl/pochoco_periph.v:144$proc$37'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:144$proc$37'.
+Found and cleaned up 1 empty switch in `\pochoco_periph.$./rtl/pochoco_periph.v:143$proc$32'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:143$proc$32'.
+Found and cleaned up 2 empty switches in `\pochoco_periph.$./rtl/pochoco_periph.v:146$proc$28'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:146$proc$28'.
+Found and cleaned up 6 empty switches in `\pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:95$proc$20'.
+Found and cleaned up 1 empty switch in `\pochoco_periph.$./rtl/pochoco_periph.v:85$proc$14'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:85$proc$14'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:78$proc$11'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:66$proc$9'.
+Found and cleaned up 2 empty switches in `\pochoco_periph.$./rtl/pochoco_periph.v:49$proc$6'.
+Removing empty process `pochoco_periph.$./rtl/pochoco_periph.v:49$proc$6'.
+Cleaned up 51 empty switches.
+
+14.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module espino_register_file.
+<suppressed ~2 debug messages>
+Optimizing module espino_regbank32.
+Optimizing module espino_load_store_unit.
+<suppressed ~5 debug messages>
+Optimizing module $paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.
+<suppressed ~9 debug messages>
+Optimizing module espino_id_stage.
+<suppressed ~5 debug messages>
+Optimizing module espino_decoder.
+<suppressed ~13 debug messages>
+Optimizing module $paramod\espino_core\BootAddr=32'00000000000000000000000000000000.
+Optimizing module espino_controller.
+Optimizing module espino_alu.
+<suppressed ~1 debug messages>
+Optimizing module pochoco_spi_slave.
+<suppressed ~25 debug messages>
+Optimizing module pochoco_soc.
+<suppressed ~4 debug messages>
+Optimizing module $paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.
+Optimizing module pochoco_periph.
+<suppressed ~23 debug messages>
+
+14.4. Executing CHECK pass (checking for obvious problems).
+Checking module espino_register_file...
+Checking module espino_regbank32...
+Checking module espino_load_store_unit...
+Checking module $paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000...
+Checking module espino_id_stage...
+Checking module espino_decoder...
+Checking module $paramod\espino_core\BootAddr=32'00000000000000000000000000000000...
+Checking module espino_controller...
+Checking module espino_alu...
+Checking module pochoco_spi_slave...
+Checking module pochoco_soc...
+Checking module $paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram...
+Checking module pochoco_periph...
+Found and reported 0 problems.
+
+14.5. Executing FLATTEN pass (flatten design).
+Deleting now unused module espino_register_file.
+Deleting now unused module espino_regbank32.
+Deleting now unused module espino_load_store_unit.
+Deleting now unused module $paramod\espino_if_stage\BootAddr=32'00000000000000000000000000000000.
+Deleting now unused module espino_id_stage.
+Deleting now unused module espino_decoder.
+Deleting now unused module $paramod\espino_core\BootAddr=32'00000000000000000000000000000000.
+Deleting now unused module espino_controller.
+Deleting now unused module espino_alu.
+Deleting now unused module pochoco_spi_slave.
+Deleting now unused module $paramod$7268ffe85ad7761de000e0160a505eec7b89b0bf\pochoco_ram.
+Deleting now unused module pochoco_periph.
+<suppressed ~13 debug messages>
+
+14.6. Executing TRIBUF pass.
+
+14.7. Executing DEMINOUT pass (demote inout ports to input or output).
+
+14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~1 debug messages>
+
+14.9. Executing CHECK pass (checking for obvious problems).
+Checking module pochoco_soc...
+Found and reported 0 problems.
+
+14.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 127 unused cells and 459 unused wires.
+<suppressed ~136 debug messages>
+
+14.11. Executing OPT pass (performing simple optimizations).
+
+14.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 384 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 316 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 315 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~207 debug messages>
+Removed a total of 69 cells.
+
+14.11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $flatten\u_periph.$procmux$1235: \u_periph.midiendo_q -> 1'0
+      Replacing known input bits on port A of cell $flatten\u_periph.$procmux$1233: \u_periph.midiendo_q -> 1'1
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$755.
+    dead port 2/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$783.
+    dead port 2/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$809.
+    dead port 2/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$824.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1115.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1121.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1127.
+    dead port 2/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$859.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1133.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1139.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1145.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1151.
+    dead port 2/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$898.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1157.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1163.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1169.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1175.
+    dead port 2/2 on $mux $flatten\u_ram.$procmux$1181.
+Removed 18 multiplexer ports.
+<suppressed ~202 debug messages>
+
+14.11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_alu.$procmux$1051: { $flatten\u_core.\u_id.\u_alu.$procmux$1052_CMP $flatten\u_core.\u_id.\u_alu.$procmux$1053_CMP $flatten\u_core.\u_id.\u_alu.$procmux$1054_CMP $flatten\u_core.\u_id.\u_alu.$procmux$1055_CMP $flatten\u_core.\u_id.\u_alu.$procmux$1056_CMP $flatten\u_core.\u_id.\u_alu.$procmux$1057_CMP }
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_decoder.$procmux$806: $auto$opt_reduce.cc:137:opt_pmux$1455
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_decoder.$procmux$819: { $auto$opt_reduce.cc:137:opt_pmux$1459 $auto$opt_reduce.cc:137:opt_pmux$1457 }
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1113:
+      Old ports: A=0, B=32'11111111000000000000000000000000, Y=$flatten\u_ram.$procmux$1113_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_ram.$procmux$1113_Y [24]
+      New connections: { $flatten\u_ram.$procmux$1113_Y [31:25] $flatten\u_ram.$procmux$1113_Y [23:0] } = { $flatten\u_ram.$procmux$1113_Y [24] $flatten\u_ram.$procmux$1113_Y [24] $flatten\u_ram.$procmux$1113_Y [24] $flatten\u_ram.$procmux$1113_Y [24] $flatten\u_ram.$procmux$1113_Y [24] $flatten\u_ram.$procmux$1113_Y [24] $flatten\u_ram.$procmux$1113_Y [24] 24'000000000000000000000000 }
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1131:
+      Old ports: A=0, B=16711680, Y=$flatten\u_ram.$procmux$1131_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_ram.$procmux$1131_Y [16]
+      New connections: { $flatten\u_ram.$procmux$1131_Y [31:17] $flatten\u_ram.$procmux$1131_Y [15:0] } = { 8'00000000 $flatten\u_ram.$procmux$1131_Y [16] $flatten\u_ram.$procmux$1131_Y [16] $flatten\u_ram.$procmux$1131_Y [16] $flatten\u_ram.$procmux$1131_Y [16] $flatten\u_ram.$procmux$1131_Y [16] $flatten\u_ram.$procmux$1131_Y [16] $flatten\u_ram.$procmux$1131_Y [16] 16'0000000000000000 }
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1149:
+      Old ports: A=0, B=65280, Y=$flatten\u_ram.$procmux$1149_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_ram.$procmux$1149_Y [8]
+      New connections: { $flatten\u_ram.$procmux$1149_Y [31:9] $flatten\u_ram.$procmux$1149_Y [7:0] } = { 16'0000000000000000 $flatten\u_ram.$procmux$1149_Y [8] $flatten\u_ram.$procmux$1149_Y [8] $flatten\u_ram.$procmux$1149_Y [8] $flatten\u_ram.$procmux$1149_Y [8] $flatten\u_ram.$procmux$1149_Y [8] $flatten\u_ram.$procmux$1149_Y [8] $flatten\u_ram.$procmux$1149_Y [8] 8'00000000 }
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_decoder.$procmux$923: $auto$opt_reduce.cc:137:opt_pmux$1461
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1167:
+      Old ports: A=0, B=255, Y=$flatten\u_ram.$procmux$1167_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\u_ram.$procmux$1167_Y [0]
+      New connections: $flatten\u_ram.$procmux$1167_Y [31:1] = { 24'000000000000000000000000 $flatten\u_ram.$procmux$1167_Y [0] $flatten\u_ram.$procmux$1167_Y [0] $flatten\u_ram.$procmux$1167_Y [0] $flatten\u_ram.$procmux$1167_Y [0] $flatten\u_ram.$procmux$1167_Y [0] $flatten\u_ram.$procmux$1167_Y [0] $flatten\u_ram.$procmux$1167_Y [0] }
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_decoder.$procmux$937: { $flatten\u_core.\u_id.\u_decoder.$procmux$784_CMP $auto$opt_reduce.cc:137:opt_pmux$1463 }
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_decoder.$procmux$975: { $auto$opt_reduce.cc:137:opt_pmux$1465 $flatten\u_core.\u_id.\u_decoder.$procmux$810_CMP }
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_decoder.$procmux$990: $auto$opt_reduce.cc:137:opt_pmux$1467
+    New ctrl vector for $pmux cell $flatten\u_core.\u_id.\u_decoder.$procmux$1047: $auto$opt_reduce.cc:137:opt_pmux$1469
+  Optimizing cells in module \pochoco_soc.
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1184:
+      Old ports: A=0, B=$flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$670, Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645
+      New ports: A=1'0, B=$flatten\u_ram.$procmux$1113_Y [24], Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24]
+      New connections: { $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [31:25] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [23:0] } = { $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$645 [24] 24'000000000000000000000000 }
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1193:
+      Old ports: A=0, B=$flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$667, Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642
+      New ports: A=1'0, B=$flatten\u_ram.$procmux$1131_Y [16], Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16]
+      New connections: { $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [31:17] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [15:0] } = { 8'00000000 $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642 [16] 16'0000000000000000 }
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1202:
+      Old ports: A=0, B=$flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$664, Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639
+      New ports: A=1'0, B=$flatten\u_ram.$procmux$1149_Y [8], Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8]
+      New connections: { $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [31:9] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [7:0] } = { 16'0000000000000000 $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639 [8] 8'00000000 }
+    Consolidated identical input bits for $mux cell $flatten\u_ram.$procmux$1211:
+      Old ports: A=0, B=$flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$661, Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636
+      New ports: A=1'0, B=$flatten\u_ram.$procmux$1167_Y [0], Y=$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0]
+      New connections: $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [31:1] = { 24'000000000000000000000000 $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0] $flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636 [0] }
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 16 changes.
+
+14.11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 305 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 304 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+14.11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 1 unused cells and 89 unused wires.
+<suppressed ~2 debug messages>
+
+14.11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~1 debug messages>
+
+14.11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+14.11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$990.
+    dead port 2/2 on $mux $flatten\u_core.\u_id.\u_decoder.$procmux$990.
+Removed 2 multiplexer ports.
+<suppressed ~184 debug messages>
+
+14.11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 302 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+14.11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.11.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+14.11.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~184 debug messages>
+
+14.11.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.11.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 302 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.11.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.11.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.11.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.11.23. Finished fast OPT passes. (There is nothing left to do.)
+
+14.12. Executing FSM pass (extract and optimize FSM).
+
+14.12.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+14.12.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+14.12.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+14.12.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.12.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+14.12.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+14.12.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+14.12.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+14.13. Executing OPT pass (performing simple optimizations).
+
+14.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 302 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~184 debug messages>
+
+14.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 302 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\u_ram.$procdff$1381 ($dff) from module pochoco_soc (D = $flatten\u_ram.$./rtl/pochoco_ram.v:44$memrd$632$\mem_DATA, Q = \u_ram.a_rdata_o).
+Adding EN signal on $procdff$1367 ($dff) from module pochoco_soc (D = $./rtl/pochoco_soc.v:46$add$224_Y, Q = \por_cnt).
+Adding EN signal on $procdff$1360 ($adff) from module pochoco_soc (D = \per_sel, Q = \rd_is_per).
+Adding EN signal on $procdff$1366 ($dff) from module pochoco_soc (D = $./rtl/pochoco_soc.v:53$add$228_Y, Q = \por_core_cnt).
+Adding EN signal on $procdff$1365 ($adff) from module pochoco_soc (D = \spi_sel, Q = \rd_is_spi).
+Adding EN signal on $flatten\u_core.\u_if.$procdff$1300 ($adff) from module pochoco_soc (D = \u_core.u_if.valid_d, Q = \u_core.u_if.valid_q).
+Adding EN signal on $flatten\u_core.\u_if.$procdff$1290 ($adff) from module pochoco_soc (D = \u_core.u_if.pc_next, Q = \u_core.u_if.pc_q).
+Adding EN signal on $flatten\u_spi.$procdff$1310 ($adff) from module pochoco_soc (D = $flatten\u_spi.$procmux$1068_Y, Q = \u_spi.rdata_o).
+Adding EN signal on $flatten\u_periph.$procdff$1396 ($adff) from module pochoco_soc (D = $flatten\u_periph.$./rtl/pochoco_periph.v:108$add$22_Y, Q = \u_periph.last_q).
+Adding EN signal on $flatten\u_spi.$procdff$1340 ($adff) from module pochoco_soc (D = $flatten\u_spi.$0\bit_cnt[3:0], Q = \u_spi.bit_cnt).
+Adding EN signal on $flatten\u_core.\u_if.$procdff$1295 ($adff) from module pochoco_soc (D = \u_core.u_if.pc_q, Q = \u_core.u_if.pc_id_q).
+Adding EN signal on $flatten\u_spi.$procdff$1315 ($adff) from module pochoco_soc (D = \u_periph.wdata_i [7:0], Q = \u_spi.tx_hold).
+Adding EN signal on $flatten\u_spi.$procdff$1320 ($adff) from module pochoco_soc (D = { \u_spi.rx_shift [6:0] \u_spi.mosi_sync [1] }, Q = \u_spi.price_q).
+Adding EN signal on $flatten\u_periph.$procdff$1391 ($adff) from module pochoco_soc (D = $flatten\u_periph.$0\lat_q[17:0], Q = \u_periph.lat_q).
+Adding EN signal on $flatten\u_spi.$procdff$1325 ($adff) from module pochoco_soc (D = $flatten\u_spi.$0\new_price_q[0:0], Q = \u_spi.new_price_q).
+Adding EN signal on $flatten\u_spi.$procdff$1330 ($adff) from module pochoco_soc (D = { \u_spi.rx_shift [6:0] \u_spi.mosi_sync [1] }, Q = \u_spi.rx_shift).
+Adding EN signal on $flatten\u_periph.$procdff$1386 ($adff) from module pochoco_soc (D = $flatten\u_periph.$procmux$1224_Y, Q = \u_periph.rdata_o).
+Adding EN signal on $flatten\u_periph.$procdff$1436 ($adff) from module pochoco_soc (D = \u_periph.wdata_i [7:0], Q = \u_periph.digit_q).
+Adding EN signal on $flatten\u_spi.$procdff$1335 ($adff) from module pochoco_soc (D = $flatten\u_spi.$0\tx_shift[7:0], Q = \u_spi.tx_shift).
+Adding EN signal on $flatten\u_periph.$procdff$1411 ($adff) from module pochoco_soc (D = $flatten\u_periph.$./rtl/pochoco_periph.v:87$add$16_Y, Q = \u_periph.ret_q).
+Adding EN signal on $flatten\u_periph.$procdff$1401 ($adff) from module pochoco_soc (D = $flatten\u_periph.$0\worst_q[17:0], Q = \u_periph.worst_q).
+Adding EN signal on $flatten\u_periph.$procdff$1431 ($adff) from module pochoco_soc (D = \u_periph.wdata_i [3:0], Q = \u_periph.led_q).
+
+14.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 23 unused cells and 23 unused wires.
+<suppressed ~24 debug messages>
+
+14.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~8 debug messages>
+
+14.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+14.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140 debug messages>
+
+14.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 302 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 300 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+14.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+14.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.13.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+14.13.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140 debug messages>
+
+14.13.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.13.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 300 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.13.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.13.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.13.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.13.23. Finished fast OPT passes. (There is nothing left to do.)
+
+14.14. Executing WREDUCE pass (reducing word size of cells).
+Removed top 23 address bits (of 32) from memory init port pochoco_soc.$flatten\u_ram.$./rtl/pochoco_ram.v:36$meminit$672$\mem (u_ram.mem).
+Removed top 28 address bits (of 32) from memory init port pochoco_soc.$flatten\u_periph.$auto$mem.cc:349:emit$688 ($flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686).
+Removed top 28 address bits (of 32) from memory init port pochoco_soc.$flatten\u_periph.$auto$mem.cc:349:emit$684 ($flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682).
+Removed top 1 bits (of 8) from FF cell pochoco_soc.$auto$ff.cc:337:slice$1505 ($adffe).
+Removed top 1 bits (of 2) from port B of cell pochoco_soc.$auto$simple.cc:214:make_patterns_logic$1526 ($ne).
+Removed top 3 bits (of 4) from port B of cell pochoco_soc.$./rtl/pochoco_soc.v:46$add$224 ($add).
+Removed top 7 bits (of 8) from port B of cell pochoco_soc.$./rtl/pochoco_soc.v:53$add$228 ($add).
+Removed top 3 bits (of 4) from port A of cell pochoco_soc.$flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:61$shl$211 ($shl).
+Removed top 29 bits (of 32) from port B of cell pochoco_soc.$flatten\u_core.\u_id.$./rtl/espino_core/espino_id_stage.v:146$add$189 ($add).
+Removed top 29 bits (of 32) from port B of cell pochoco_soc.$flatten\u_core.\u_if.$./rtl/espino_core/espino_if_stage.v:34$add$674 ($add).
+Removed top 1 bits (of 2) from port B of cell pochoco_soc.$flatten\u_core.\u_lsu.$procmux$699_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell pochoco_soc.$flatten\u_core.\u_id.$procmux$713_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell pochoco_soc.$flatten\u_core.\u_id.$procmux$717_CMP0 ($eq).
+Removed top 12 bits (of 32) from mux cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$983 ($mux).
+Removed top 1 bits (of 32) from mux cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$937 ($pmux).
+Removed top 1 bits (of 7) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$930_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$929_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$899_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$860_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$856_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$855_CMP0 ($eq).
+Removed top 5 bits (of 7) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$810_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$784_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$procmux$753_CMP0 ($eq).
+Removed top 3 bits (of 4) from mux cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$./rtl/espino_core/espino_decoder.v:161$ternary$169 ($mux).
+Removed top 3 bits (of 4) from mux cell pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$./rtl/espino_core/espino_decoder.v:156$ternary$168 ($mux).
+Removed top 3 bits (of 4) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_alu.$procmux$1057_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_alu.$procmux$1056_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_alu.$procmux$1055_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell pochoco_soc.$flatten\u_core.\u_id.\u_alu.$procmux$1054_CMP0 ($eq).
+Removed top 17 bits (of 18) from port B of cell pochoco_soc.$flatten\u_periph.$./rtl/pochoco_periph.v:111$add$27 ($add).
+Removed top 31 bits (of 32) from port B of cell pochoco_soc.$flatten\u_periph.$./rtl/pochoco_periph.v:87$add$16 ($add).
+Removed top 31 bits (of 32) from port B of cell pochoco_soc.$flatten\u_periph.$./rtl/pochoco_periph.v:80$add$13 ($add).
+Removed top 4 bits (of 6) from port B of cell pochoco_soc.$flatten\u_periph.$procmux$1229_CMP0 ($eq).
+Removed top 4 bits (of 6) from port B of cell pochoco_soc.$flatten\u_periph.$procmux$1228_CMP0 ($eq).
+Removed top 3 bits (of 6) from port B of cell pochoco_soc.$flatten\u_periph.$procmux$1227_CMP0 ($eq).
+Removed top 3 bits (of 6) from port B of cell pochoco_soc.$flatten\u_periph.$procmux$1226_CMP0 ($eq).
+Removed top 3 bits (of 6) from port B of cell pochoco_soc.$flatten\u_periph.$procmux$1225_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell pochoco_soc.$flatten\u_spi.$./rtl/pochoco_spi_slave.v:86$add$132 ($add).
+Removed top 1 bits (of 4) from port B of cell pochoco_soc.$flatten\u_spi.$./rtl/pochoco_spi_slave.v:71$eq$126 ($eq).
+Removed top 1 bits (of 3) from FF cell pochoco_soc.$flatten\u_spi.$procdff$1350 ($adff).
+Removed top 24 bits (of 32) from mux cell pochoco_soc.$flatten\u_spi.$procmux$1068 ($pmux).
+Removed top 5 bits (of 6) from port B of cell pochoco_soc.$flatten\u_spi.$procmux$1069_CMP0 ($eq).
+Removed top 24 bits (of 32) from wire pochoco_soc.$flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$661.
+Removed top 16 bits (of 32) from wire pochoco_soc.$flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$664.
+Removed top 8 bits (of 32) from wire pochoco_soc.$flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$667.
+Removed top 3 bits (of 4) from wire pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$./rtl/espino_core/espino_decoder.v:146$ternary$167_Y.
+Removed top 3 bits (of 4) from wire pochoco_soc.$flatten\u_core.\u_id.\u_decoder.$./rtl/espino_core/espino_decoder.v:156$ternary$168_Y.
+Removed top 8 bits (of 32) from wire pochoco_soc.$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:51$629_EN[31:0]$642.
+Removed top 16 bits (of 32) from wire pochoco_soc.$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:50$628_EN[31:0]$639.
+Removed top 24 bits (of 32) from wire pochoco_soc.$flatten\u_spi.$procmux$1068_Y.
+Removed top 24 bits (of 32) from wire pochoco_soc.$flatten\u_ram.$0$memwr$\mem$./rtl/pochoco_ram.v:49$627_EN[31:0]$636.
+
+14.15. Executing PEEPOPT pass (run peephole optimizers).
+
+14.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+14.17. Executing SHARE pass (SAT-based resource sharing).
+
+14.18. Executing TECHMAP pass (map to technology primitives).
+
+14.18.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/cmp2lut.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/cmp2lut.v' to AST representation.
+Generating RTLIL representation for module `\_90_lut_cmp_'.
+Successfully finished Verilog frontend.
+
+14.18.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~84 debug messages>
+
+14.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.20. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.21. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module pochoco_soc:
+  creating $macc model for $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:65$add$152 ($add).
+  creating $macc model for $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:66$sub$153 ($sub).
+  creating $macc model for $flatten\u_periph.$./rtl/pochoco_periph.v:87$add$16 ($add).
+  creating $macc model for $flatten\u_periph.$./rtl/pochoco_periph.v:80$add$13 ($add).
+  creating $macc model for $flatten\u_periph.$./rtl/pochoco_periph.v:111$add$27 ($add).
+  creating $macc model for $flatten\u_spi.$./rtl/pochoco_spi_slave.v:86$add$132 ($add).
+  creating $macc model for $flatten\u_core.\u_id.$./rtl/espino_core/espino_id_stage.v:146$add$189 ($add).
+  creating $macc model for $flatten\u_core.\u_id.$./rtl/espino_core/espino_id_stage.v:138$add$184 ($add).
+  creating $macc model for $flatten\u_core.\u_if.$./rtl/espino_core/espino_if_stage.v:34$add$674 ($add).
+  creating $macc model for $./rtl/pochoco_soc.v:53$add$228 ($add).
+  creating $macc model for $./rtl/pochoco_soc.v:46$add$224 ($add).
+  creating $alu model for $macc $./rtl/pochoco_soc.v:46$add$224.
+  creating $alu model for $macc $./rtl/pochoco_soc.v:53$add$228.
+  creating $alu model for $macc $flatten\u_core.\u_if.$./rtl/espino_core/espino_if_stage.v:34$add$674.
+  creating $alu model for $macc $flatten\u_core.\u_id.$./rtl/espino_core/espino_id_stage.v:138$add$184.
+  creating $alu model for $macc $flatten\u_core.\u_id.$./rtl/espino_core/espino_id_stage.v:146$add$189.
+  creating $alu model for $macc $flatten\u_spi.$./rtl/pochoco_spi_slave.v:86$add$132.
+  creating $alu model for $macc $flatten\u_periph.$./rtl/pochoco_periph.v:111$add$27.
+  creating $alu model for $macc $flatten\u_periph.$./rtl/pochoco_periph.v:80$add$13.
+  creating $alu model for $macc $flatten\u_periph.$./rtl/pochoco_periph.v:87$add$16.
+  creating $alu model for $macc $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:66$sub$153.
+  creating $alu model for $macc $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:65$add$152.
+  creating $alu model for $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:47$lt$145 ($lt): merged with $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:66$sub$153.
+  creating $alu model for $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:48$lt$146 ($lt): merged with $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:66$sub$153.
+  creating $alu model for $flatten\u_periph.$./rtl/pochoco_periph.v:109$gt$24 ($gt): new $alu
+  creating $alu model for $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:46$eq$144 ($eq): merged with $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:66$sub$153.
+  creating $alu cell for $flatten\u_periph.$./rtl/pochoco_periph.v:109$gt$24: $auto$alumacc.cc:578:replace_alu$1548
+  creating $alu cell for $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:65$add$152: $auto$alumacc.cc:578:replace_alu$1559
+  creating $alu cell for $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:66$sub$153, $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:47$lt$145, $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:48$lt$146, $flatten\u_core.\u_id.\u_alu.$./rtl/espino_core/espino_alu.v:46$eq$144: $auto$alumacc.cc:578:replace_alu$1562
+  creating $alu cell for $flatten\u_periph.$./rtl/pochoco_periph.v:87$add$16: $auto$alumacc.cc:578:replace_alu$1573
+  creating $alu cell for $flatten\u_periph.$./rtl/pochoco_periph.v:80$add$13: $auto$alumacc.cc:578:replace_alu$1576
+  creating $alu cell for $flatten\u_periph.$./rtl/pochoco_periph.v:111$add$27: $auto$alumacc.cc:578:replace_alu$1579
+  creating $alu cell for $flatten\u_spi.$./rtl/pochoco_spi_slave.v:86$add$132: $auto$alumacc.cc:578:replace_alu$1582
+  creating $alu cell for $flatten\u_core.\u_id.$./rtl/espino_core/espino_id_stage.v:146$add$189: $auto$alumacc.cc:578:replace_alu$1585
+  creating $alu cell for $flatten\u_core.\u_id.$./rtl/espino_core/espino_id_stage.v:138$add$184: $auto$alumacc.cc:578:replace_alu$1588
+  creating $alu cell for $flatten\u_core.\u_if.$./rtl/espino_core/espino_if_stage.v:34$add$674: $auto$alumacc.cc:578:replace_alu$1591
+  creating $alu cell for $./rtl/pochoco_soc.v:53$add$228: $auto$alumacc.cc:578:replace_alu$1594
+  creating $alu cell for $./rtl/pochoco_soc.v:46$add$224: $auto$alumacc.cc:578:replace_alu$1597
+  created 12 $alu and 0 $macc cells.
+
+14.22. Executing OPT pass (performing simple optimizations).
+
+14.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~2 debug messages>
+
+14.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 304 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.22.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140 debug messages>
+
+14.22.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.22.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 304 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 303 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+14.22.6. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 11 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 12 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 13 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 14 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 15 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$1477 ($adffe) from module pochoco_soc.
+
+14.22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+14.22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.22.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+14.22.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~140 debug messages>
+
+14.22.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.22.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 303 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.22.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.22.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.22.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.22.16. Finished fast OPT passes. (There is nothing left to do.)
+
+14.23. Executing MEMORY pass.
+
+14.23.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 96 transformations.
+
+14.23.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 6 transformations.
+
+14.23.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing pochoco_soc.u_ram.mem write port 0.
+  Analyzing pochoco_soc.u_ram.mem write port 1.
+  Analyzing pochoco_soc.u_ram.mem write port 2.
+  Analyzing pochoco_soc.u_ram.mem write port 3.
+
+14.23.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+14.23.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682'[0] in module `\pochoco_soc':
+    no output FF found.
+Checking read port `$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686'[0] in module `\pochoco_soc':
+    no output FF found.
+Checking read port `\u_ram.mem'[0] in module `\pochoco_soc':
+    merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+Checking read port `\u_ram.mem'[1] in module `\pochoco_soc':
+    merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+Checking read port address `$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682'[0] in module `\pochoco_soc':
+    address FF has async set and/or reset, not supported.
+Checking read port address `$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686'[0] in module `\pochoco_soc':
+    address FF has async set and/or reset, not supported.
+
+14.23.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 2 unused cells and 66 unused wires.
+<suppressed ~3 debug messages>
+
+14.23.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating read ports of memory pochoco_soc.u_ram.mem by address:
+Consolidating write ports of memory pochoco_soc.u_ram.mem by address:
+  Merging ports 0, 1 (address \u_core.u_id.alu_result [10:2]).
+  Merging ports 0, 2 (address \u_core.u_id.alu_result [10:2]).
+  Merging ports 0, 3 (address \u_core.u_id.alu_result [10:2]).
+
+14.23.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+14.23.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 8 unused cells and 8 unused wires.
+<suppressed ~9 debug messages>
+
+14.23.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+14.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.25. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+using FF mapping for memory pochoco_soc.$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686
+using FF mapping for memory pochoco_soc.$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682
+mapping memory pochoco_soc.u_ram.mem via $__ICE40_RAM4K_
+<suppressed ~109 debug messages>
+
+14.26. Executing TECHMAP pass (map to technology primitives).
+
+14.26.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/brams_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/brams_map.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_RAM4K_'.
+Successfully finished Verilog frontend.
+
+14.26.2. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/spram_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/spram_map.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_SPRAM_'.
+Successfully finished Verilog frontend.
+
+14.26.3. Continuing TECHMAP pass.
+Using template $paramod$bd36b0d56af0269451ca98636f70c781625fa05c$__ICE40_RAM4K_ for cells of type $__ICE40_RAM4K_.
+Using template $paramod$def2eaa8bfdbb26e058c66739a107bd66e0b5858$__ICE40_RAM4K_ for cells of type $__ICE40_RAM4K_.
+Using template $paramod$bd021076380fa571aa7b5b03e6ab2457c7c0fd29$__ICE40_RAM4K_ for cells of type $__ICE40_RAM4K_.
+Using template $paramod$7f6c8ec11f48d168bd09392eeec70279a0775a8d$__ICE40_RAM4K_ for cells of type $__ICE40_RAM4K_.
+No more expansions possible.
+<suppressed ~88 debug messages>
+
+14.27. Executing ICE40_BRAMINIT pass.
+
+14.28. Executing OPT pass (performing simple optimizations).
+
+14.28.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~135 debug messages>
+
+14.28.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 291 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.28.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$1476 ($adffe) from module pochoco_soc (D = \u_core.u_if.pc_next [1:0], Q = \u_core.u_if.pc_q [1:0]).
+Removing always-active EN on $auto$mem.cc:1172:emulate_transparency$1705 ($dffe) from module pochoco_soc.
+Adding SRST signal on $auto$mem.cc:1651:emulate_read_first$1678 ($dff) from module pochoco_soc (D = { $flatten\u_ram.$2$memwr$\mem$./rtl/pochoco_ram.v:52$630_EN[31:0]$670 [24] $auto$wreduce.cc:514:run$1540 [16] $auto$wreduce.cc:514:run$1539 [8] $auto$wreduce.cc:514:run$1538 [0] }, Q = $auto$mem.cc:1648:emulate_read_first$1675, rval = 4'0000).
+
+14.28.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 4 unused cells and 149 unused wires.
+<suppressed ~5 debug messages>
+
+14.28.5. Rerunning OPT passes. (Removed registers in this run.)
+
+14.28.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~2 debug messages>
+
+14.28.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 289 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 288 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+14.28.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.28.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+14.28.10. Finished fast OPT passes.
+
+14.29. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory $flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686 in module \pochoco_soc:
+  created 16 $dff cells and 0 static cells of width 7.
+  read interface: 0 $dff and 15 $mux cells.
+  write interface: 0 write mux blocks.
+Mapping memory $flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682 in module \pochoco_soc:
+  created 16 $dff cells and 0 static cells of width 7.
+  read interface: 0 $dff and 15 $mux cells.
+  write interface: 0 write mux blocks.
+
+14.30. Executing OPT pass (performing simple optimizations).
+
+14.30.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.30.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 316 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.30.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~125 debug messages>
+
+14.30.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][6]$1906:
+      Old ports: A=7'0111001, B=7'1011110, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886
+      New ports: A=2'01, B=2'10, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886 [1:0]
+      New connections: $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886 [6:2] = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886 [1:0] 2'11 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886 [1] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][5]$1903:
+      Old ports: A=7'1110111, B=7'1111100, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884
+      New ports: A=2'01, B=2'10, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884 [0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884 [2:1] } = { 4'1111 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884 [0] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][4]$1900:
+      Old ports: A=7'1111111, B=7'1101111, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$a$1883
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$a$1883 [4]
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$a$1883 [6:5] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$a$1883 [3:0] } = 6'111111
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][3]$1897:
+      Old ports: A=7'1111101, B=7'0000111, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881
+      New ports: A=2'10, B=2'01, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [1] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [2] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [0] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [3] 2'11 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][2]$1894:
+      Old ports: A=7'1100110, B=7'1101101, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$a$1880
+      New ports: A=2'10, B=2'01, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$a$1880 [1:0]
+      New connections: $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$a$1880 [6:2] = { 3'110 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$a$1880 [0] 1'1 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][1]$1891:
+      Old ports: A=7'1011011, B=7'1001111, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878
+      New ports: A=2'10, B=2'01, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878 [4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878 [2] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878 [6:5] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878 [1:0] } = 5'10111
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][0]$1888:
+      Old ports: A=7'0111111, B=7'0000110, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [0]
+      New connections: $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [6:1] = { 1'0 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [0] 2'11 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][6]$1861:
+      Old ports: A=7'0111001, B=7'1011110, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841
+      New ports: A=2'01, B=2'10, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841 [1:0]
+      New connections: $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841 [6:2] = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841 [1:0] 2'11 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841 [1] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][5]$1858:
+      Old ports: A=7'1110111, B=7'1111100, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839
+      New ports: A=2'01, B=2'10, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839 [0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839 [2:1] } = { 4'1111 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839 [0] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][4]$1855:
+      Old ports: A=7'1111111, B=7'1101111, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$a$1838
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$a$1838 [4]
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$a$1838 [6:5] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$a$1838 [3:0] } = 6'111111
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][3]$1852:
+      Old ports: A=7'1111101, B=7'0000111, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836
+      New ports: A=2'10, B=2'01, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [1] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [2] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [0] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [3] 2'11 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][2]$1849:
+      Old ports: A=7'1100110, B=7'1101101, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$a$1835
+      New ports: A=2'10, B=2'01, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$a$1835 [1:0]
+      New connections: $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$a$1835 [6:2] = { 3'110 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$a$1835 [0] 1'1 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][1]$1846:
+      Old ports: A=7'1011011, B=7'1001111, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833
+      New ports: A=2'10, B=2'01, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833 [4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833 [2] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833 [6:5] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833 [1:0] } = 5'10111
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][0]$1843:
+      Old ports: A=7'0111111, B=7'0000110, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [0]
+      New connections: $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [6:1] = { 1'0 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [0] 2'11 }
+    Consolidated identical input bits for $mux cell $flatten\u_core.\u_id.\u_decoder.$procmux$983:
+      Old ports: A={ \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [7] \u_ram.a_rdata_o [30:25] \u_ram.a_rdata_o [11:8] 1'0 }, B={ \u_ram.a_rdata_o [19:12] \u_ram.a_rdata_o [20] \u_ram.a_rdata_o [30:21] 1'0 }, Y=\u_core.u_id.imm_target [19:0]
+      New ports: A={ \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [31] \u_ram.a_rdata_o [7] \u_ram.a_rdata_o [11:8] }, B={ \u_ram.a_rdata_o [19:12] \u_ram.a_rdata_o [20] \u_ram.a_rdata_o [24:21] }, Y={ \u_core.u_id.imm_target [19:11] \u_core.u_id.imm_target [4:1] }
+      New connections: { \u_core.u_id.imm_target [10:5] \u_core.u_id.imm_target [0] } = { \u_ram.a_rdata_o [30:25] 1'0 }
+    Consolidated identical input bits for $pmux cell $flatten\u_core.\u_lsu.$procmux$694:
+      Old ports: A=\u_core.u_id.rf_rdata_b_i, B={ \u_core.u_id.rf_rdata_b_i [7:0] \u_core.u_id.rf_rdata_b_i [7:0] \u_core.u_id.rf_rdata_b_i [7:0] \u_core.u_id.rf_rdata_b_i [7:0] \u_core.u_id.rf_rdata_b_i [15:0] \u_core.u_id.rf_rdata_b_i [15:0] }, Y={ \u_ram.b_wdata_i [31:8] \u_periph.wdata_i [7:0] }
+      New ports: A=\u_core.u_id.rf_rdata_b_i [31:8], B={ \u_core.u_id.rf_rdata_b_i [7:0] \u_core.u_id.rf_rdata_b_i [7:0] \u_core.u_id.rf_rdata_b_i [7:0] \u_core.u_id.rf_rdata_b_i [15:0] \u_core.u_id.rf_rdata_b_i [15:8] }, Y=\u_ram.b_wdata_i [31:8]
+      New connections: \u_periph.wdata_i [7:0] = \u_core.u_id.rf_rdata_b_i [7:0]
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][3][7]$1864:
+      Old ports: A=7'1111001, B=7'1110001, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$b$1842
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$b$1842 [3]
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$b$1842 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$b$1842 [2:0] } = 6'111001
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][3][7]$1909:
+      Old ports: A=7'1111001, B=7'1110001, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$b$1887
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$b$1887 [3]
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$b$1887 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$b$1887 [2:0] } = 6'111001
+    Consolidated identical input bits for $mux cell $flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212:
+      Old ports: A=4'0011, B=4'1100, Y=$flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212_Y
+      New ports: A=2'01, B=2'10, Y={ $flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212_Y [2] $flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212_Y [0] }
+      New connections: { $flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212_Y [3] $flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212_Y [1] } = { $flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212_Y [2] $flatten\u_core.\u_lsu.$./rtl/espino_core/espino_load_store_unit.v:62$ternary$212_Y [0] }
+  Optimizing cells in module \pochoco_soc.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$1885:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$b$1887, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875
+      New ports: A={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886 [1] 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$a$1886 [1:0] }, B={ 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][3]$b$1887 [3] 2'01 }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875 [6] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875 [1:0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875 [5:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875 [2] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875 [0] 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$b$1875 [1] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$1882:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$a$1883, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$a$1874
+      New ports: A={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$a$1883 [4] 2'11 }, B={ 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][2]$b$1884 [0] }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$a$1874 [4:3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$a$1874 [0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$a$1874 [6:5] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$a$1874 [2:1] } = { 3'111 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][1]$a$1874 [0] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$1879:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$a$1880, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$b$1872
+      New ports: A={ 2'10 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$a$1880 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$a$1880 [1:0] }, B={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][1]$b$1881 [1] 1'1 }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$b$1872 [5:3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$b$1872 [1:0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$b$1872 [6] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$b$1872 [2] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$b$1872 [5] 1'1 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$1876:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$a$1871
+      New ports: A={ 1'0 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [0] 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$a$1877 [0] }, B={ 2'10 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878 [4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][2][0]$b$1878 [2] 1'1 }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$a$1871 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$a$1871 [2] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$a$1871 [0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$a$1871 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$a$1871 [1] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$682$rdmux[0][1][0]$a$1871 [0] 1'1 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$1840:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$b$1842, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830
+      New ports: A={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841 [1] 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$a$1841 [1:0] }, B={ 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][3]$b$1842 [3] 2'01 }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830 [6] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830 [1:0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830 [5:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830 [2] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830 [0] 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$b$1830 [1] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$1837:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$a$1838, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$a$1829
+      New ports: A={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$a$1838 [4] 2'11 }, B={ 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][2]$b$1839 [0] }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$a$1829 [4:3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$a$1829 [0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$a$1829 [6:5] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$a$1829 [2:1] } = { 3'111 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][1]$a$1829 [0] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$1834:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$a$1835, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$b$1827
+      New ports: A={ 2'10 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$a$1835 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$a$1835 [1:0] }, B={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][1]$b$1836 [1] 1'1 }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$b$1827 [5:3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$b$1827 [1:0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$b$1827 [6] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$b$1827 [2] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$b$1827 [5] 1'1 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$1831:
+      Old ports: A=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832, B=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833, Y=$memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$a$1826
+      New ports: A={ 1'0 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [0] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [0] 1'1 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$a$1832 [0] }, B={ 2'10 $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833 [4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][2][0]$b$1833 [2] 1'1 }, Y={ $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$a$1826 [6:4] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$a$1826 [2] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$a$1826 [0] }
+      New connections: { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$a$1826 [3] $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$a$1826 [1] } = { $memory$flatten\u_periph.$auto$proc_rom.cc:155:do_switch$686$rdmux[0][1][0]$a$1826 [0] 1'1 }
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 27 changes.
+
+14.30.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 316 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 306 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~30 debug messages>
+Removed a total of 10 cells.
+
+14.30.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.30.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 42 unused wires.
+<suppressed ~1 debug messages>
+
+14.30.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~1 debug messages>
+
+14.30.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+14.30.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~137 debug messages>
+
+14.30.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.30.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 306 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.30.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.30.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.30.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.30.16. Finished fast OPT passes. (There is nothing left to do.)
+
+14.31. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+14.32. Executing TECHMAP pass (map to technology primitives).
+
+14.32.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+14.32.2. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/arith_map.v' to AST representation.
+Generating RTLIL representation for module `\_80_ice40_alu'.
+Successfully finished Verilog frontend.
+
+14.32.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $ne.
+Using template $paramod$ea402187f386206c0840504755479bf827f47707\_80_ice40_alu for cells of type $alu.
+Using template $paramod$12350b8c8422a70d10b7db4eaae1202a7148b784\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_80_ice40_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_80_ice40_alu for cells of type $alu.
+Using template $paramod$44a13d10af618e7fbe7b9aad2f6151ffcee1e2fa\_80_ice40_alu for cells of type $alu.
+Using template $paramod$ebf89ea36a793f0f77858f212141d47c833068ad\_80_ice40_alu for cells of type $alu.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$constmap:574a95964644c704a7e64c257267b27c2c48aa52$paramod$77562a466236eb4a6d905351a0995599b75075cb\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $pos.
+No more expansions possible.
+<suppressed ~664 debug messages>
+
+14.33. Executing OPT pass (performing simple optimizations).
+
+14.33.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~1190 debug messages>
+
+14.33.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 3343 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 3020 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 2946 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 2932 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 2931 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~1236 debug messages>
+Removed a total of 412 cells.
+
+14.33.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.33.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 189 unused cells and 977 unused wires.
+<suppressed ~190 debug messages>
+
+14.33.5. Finished fast OPT passes.
+
+14.34. Executing ICE40_OPT pass (performing simple optimizations).
+
+14.34.1. Running ICE40 specific optimizations.
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1597.slice[0].carry: CO=\por_cnt [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1594.slice[0].carry: CO=\por_core_cnt [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1591.slice[0].carry: CO=\u_core.u_if.pc_q [2]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1585.slice[0].carry: CO=\u_core.u_if.pc_id_q [2]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1582.slice[0].carry: CO=\u_spi.bit_cnt [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1576.slice[0].carry: CO=\u_periph.cyc_q [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1573.slice[0].carry: CO=\u_periph.ret_q [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) pochoco_soc.$auto$alumacc.cc:578:replace_alu$1579.slice[0].carry: CO=\u_periph.lat_q [0]
+
+14.34.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~4 debug messages>
+
+14.34.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 2738 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.34.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.34.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+14.34.6. Rerunning OPT passes. (Removed registers in this run.)
+
+14.34.7. Running ICE40 specific optimizations.
+
+14.34.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.34.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 2738 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.34.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.34.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.34.12. Finished OPT passes. (There is nothing left to do.)
+
+14.35. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+
+14.36. Executing TECHMAP pass (map to technology primitives).
+
+14.36.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+14.36.2. Continuing TECHMAP pass.
+Using template $_DFFE_PP_ for cells of type $_DFFE_PP_.
+Using template $_DFFE_PP0P_ for cells of type $_DFFE_PP0P_.
+Using template $_DFF_PP0_ for cells of type $_DFF_PP0_.
+Using template $_DFF_P_ for cells of type $_DFF_P_.
+Using template $_SDFF_PP0_ for cells of type $_SDFF_PP0_.
+Using template $_DFF_PP1_ for cells of type $_DFF_PP1_.
+No more expansions possible.
+<suppressed ~443 debug messages>
+
+14.37. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~292 debug messages>
+
+14.38. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1573.slice[0].carry ($lut).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1576.slice[0].carry ($lut).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1579.slice[0].carry ($lut).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1582.slice[0].carry ($lut).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1585.slice[0].carry ($lut).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1591.slice[0].carry ($lut).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1594.slice[0].carry ($lut).
+Mapping pochoco_soc.$auto$alumacc.cc:578:replace_alu$1597.slice[0].carry ($lut).
+
+14.39. Executing ICE40_OPT pass (performing simple optimizations).
+
+14.39.1. Running ICE40 specific optimizations.
+
+14.39.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~193 debug messages>
+
+14.39.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 2840 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 2734 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~318 debug messages>
+Removed a total of 106 cells.
+
+14.39.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.39.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 2 unused cells and 2705 unused wires.
+<suppressed ~12 debug messages>
+
+14.39.6. Rerunning OPT passes. (Removed registers in this run.)
+
+14.39.7. Running ICE40 specific optimizations.
+
+14.39.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.39.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 2732 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.39.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.39.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.39.12. Finished OPT passes. (There is nothing left to do.)
+
+14.40. Executing CHECK pass (checking for obvious problems).
+Checking module pochoco_soc...
+Found and reported 0 problems.
+
+14.41. Executing TECHMAP pass (map to technology primitives).
+
+14.41.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/latches_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/latches_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Successfully finished Verilog frontend.
+
+14.41.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+14.42. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_CARRY_WRAPPER'.
+Successfully finished Verilog frontend.
+
+14.43. Executing ABC9 pass.
+
+14.43.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+14.43.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+14.43.3. Executing PROC pass (convert processes to netlists).
+
+14.43.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.43.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:662$proc$438 in module SB_DFFER.
+Removed a total of 0 dead cases.
+
+14.43.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 1 assignment to connection.
+
+14.43.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:660$proc$441'.
+  Set init value: \Q = 1'0
+
+14.43.3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \R in `\SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:662$proc$438'.
+
+14.43.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~1 debug messages>
+
+14.43.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:660$proc$441'.
+Creating decoders for process `\SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:662$proc$438'.
+     1/1: $0\Q[0:0]
+
+14.43.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+14.43.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\SB_DFFER.\Q' using process `\SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:662$proc$438'.
+  created $adff cell `$procdff$9314' with positive edge clock and positive level reset.
+
+14.43.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.43.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:660$proc$441'.
+Found and cleaned up 1 empty switch in `\SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:662$proc$438'.
+Removing empty process `SB_DFFER.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:662$proc$438'.
+Cleaned up 1 empty switch.
+
+14.43.4. Executing PROC pass (convert processes to netlists).
+
+14.43.4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.43.4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:406$proc$422 in module SB_DFFR.
+Removed a total of 0 dead cases.
+
+14.43.4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 1 assignment to connection.
+
+14.43.4.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\SB_DFFR.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:404$proc$424'.
+  Set init value: \Q = 1'0
+
+14.43.4.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \R in `\SB_DFFR.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:406$proc$422'.
+
+14.43.4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+14.43.4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\SB_DFFR.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:404$proc$424'.
+Creating decoders for process `\SB_DFFR.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:406$proc$422'.
+     1/1: $0\Q[0:0]
+
+14.43.4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+14.43.4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\SB_DFFR.\Q' using process `\SB_DFFR.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:406$proc$422'.
+  created $adff cell `$procdff$9317' with positive edge clock and positive level reset.
+
+14.43.4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.43.4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `SB_DFFR.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:404$proc$424'.
+Removing empty process `SB_DFFR.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:406$proc$422'.
+Cleaned up 0 empty switches.
+
+14.43.5. Executing PROC pass (convert processes to netlists).
+
+14.43.5.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.43.5.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:527$proc$428 in module SB_DFFS.
+Removed a total of 0 dead cases.
+
+14.43.5.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 1 assignment to connection.
+
+14.43.5.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\SB_DFFS.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:525$proc$430'.
+  Set init value: \Q = 1'0
+
+14.43.5.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \S in `\SB_DFFS.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:527$proc$428'.
+
+14.43.5.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+14.43.5.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\SB_DFFS.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:525$proc$430'.
+Creating decoders for process `\SB_DFFS.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:527$proc$428'.
+     1/1: $0\Q[0:0]
+
+14.43.5.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+14.43.5.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\SB_DFFS.\Q' using process `\SB_DFFS.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:527$proc$428'.
+  created $adff cell `$procdff$9320' with positive edge clock and positive level reset.
+
+14.43.5.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.43.5.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `SB_DFFS.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:525$proc$430'.
+Removing empty process `SB_DFFS.$/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_sim.v:527$proc$428'.
+Cleaned up 0 empty switches.
+
+14.43.6. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module pochoco_soc.
+Found 0 SCCs.
+
+14.43.7. Executing ABC9_OPS pass (helper functions for ABC9).
+
+14.43.8. Executing TECHMAP pass (map to technology primitives).
+
+14.43.8.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+14.43.8.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~138 debug messages>
+
+14.43.9. Executing OPT pass (performing simple optimizations).
+
+14.43.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SB_DFFS.
+Optimizing module SB_DFFR.
+Optimizing module SB_DFFER.
+
+14.43.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SB_DFFS'.
+Computing hashes of 2 cells of `\SB_DFFS'.
+Finding duplicate cells in `\SB_DFFS'.
+Finding identical cells in module `\SB_DFFR'.
+Computing hashes of 2 cells of `\SB_DFFR'.
+Finding duplicate cells in `\SB_DFFR'.
+Finding identical cells in module `\SB_DFFER'.
+Computing hashes of 2 cells of `\SB_DFFER'.
+Finding duplicate cells in `\SB_DFFER'.
+Removed a total of 0 cells.
+
+14.43.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SB_DFFS..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \SB_DFFR..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \SB_DFFER..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+14.43.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SB_DFFS.
+  Optimizing cells in module \SB_DFFR.
+  Optimizing cells in module \SB_DFFER.
+Performed a total of 0 changes.
+
+14.43.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SB_DFFS'.
+Computing hashes of 2 cells of `\SB_DFFS'.
+Finding duplicate cells in `\SB_DFFS'.
+Finding identical cells in module `\SB_DFFR'.
+Computing hashes of 2 cells of `\SB_DFFR'.
+Finding duplicate cells in `\SB_DFFR'.
+Finding identical cells in module `\SB_DFFER'.
+Computing hashes of 2 cells of `\SB_DFFER'.
+Finding duplicate cells in `\SB_DFFER'.
+Removed a total of 0 cells.
+
+14.43.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.43.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SB_DFFS..
+Finding unused cells or wires in module \SB_DFFR..
+Finding unused cells or wires in module \SB_DFFER..
+
+14.43.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SB_DFFS.
+Optimizing module SB_DFFR.
+Optimizing module SB_DFFER.
+
+14.43.9.9. Finished fast OPT passes. (There is nothing left to do.)
+
+14.43.10. Executing TECHMAP pass (map to technology primitives).
+
+14.43.10.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/abc9_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/abc9_map.v' to AST representation.
+Lexer warning: The SystemVerilog keyword `bit' (at /home/conib/oss-cad-suite/lib/../share/yosys/abc9_map.v:35) is not recognized unless read_verilog is called with -sv!
+Generating RTLIL representation for module `$__ABC9_BARRIER_MAP'.
+Successfully finished Verilog frontend.
+
+14.43.10.2. Continuing TECHMAP pass.
+Using template SB_DFFER for cells of type SB_DFFER.
+Using template SB_DFFR for cells of type SB_DFFR.
+Using template SB_DFFS for cells of type SB_DFFS.
+No more expansions possible.
+<suppressed ~298 debug messages>
+
+14.43.11. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/abc9_model.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+14.43.12. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~831 debug messages>
+
+14.43.13. Executing ABC9_OPS pass (helper functions for ABC9).
+
+14.43.14. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+14.43.15. Executing TECHMAP pass (map to technology primitives).
+
+14.43.15.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+14.43.15.2. Continuing TECHMAP pass.
+Using template $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 for cells of type $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1.
+Using template $paramod\SB_LUT4\LUT_INIT=16'0110100110010110 for cells of type SB_LUT4.
+Using template SB_CARRY for cells of type SB_CARRY.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+No more expansions possible.
+<suppressed ~165 debug messages>
+
+14.43.16. Executing OPT pass (performing simple optimizations).
+
+14.43.16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+<suppressed ~4 debug messages>
+
+14.43.16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 30 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 20 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Computing hashes of 18 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+<suppressed ~29 debug messages>
+Removed a total of 12 cells.
+
+14.43.16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+14.43.16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.43.16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 18 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.43.16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.43.16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+Removed 0 unused cells and 24 unused wires.
+<suppressed ~1 debug messages>
+
+14.43.16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.43.16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+14.43.16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pochoco_soc..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+14.43.16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pochoco_soc.
+Performed a total of 0 changes.
+
+14.43.16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pochoco_soc'.
+Computing hashes of 18 cells of `\pochoco_soc'.
+Finding duplicate cells in `\pochoco_soc'.
+Removed a total of 0 cells.
+
+14.43.16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+14.43.16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pochoco_soc..
+
+14.43.16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pochoco_soc.
+
+14.43.16.16. Finished fast OPT passes. (There is nothing left to do.)
+
+14.43.17. Executing AIGMAP pass (map logic to AIG).
+Module pochoco_soc: replaced 1171 cells with 6631 new cells, skipped 2682 cells.
+  replaced 3 cell types:
+     547 $_MUX_
+     522 $_OR_
+     102 $_XOR_
+  not replaced 26 cell types:
+     657 $_AND_
+     195 $_NOT_
+      13 $scopeinfo
+     263 $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1
+       4 $paramod$23dd8c799cf8365f3c773ea1006e20f1d608155f\SB_RAM40_4K
+       2 $paramod$4ad43fb7070455dd5e2735492b9aac1619ef5e01\SB_RAM40_4K
+       2 $paramod$32cd470f70e6b40c36663bea28a26e29a0b19a19\SB_RAM40_4K
+       2 $paramod$80a96335320a62624c8f0c2b7029c3376ae7a91a\SB_RAM40_4K
+       2 $paramod$bd10af97ae208fb1c8284ce30bcbdb02fcb6b839\SB_RAM40_4K
+     241 SB_DFFER_$abc9_byp
+      48 SB_DFFR_$abc9_byp
+       3 SB_DFFS_$abc9_byp
+      77 SB_DFF
+      48 SB_DFFE
+       4 SB_DFFSR
+      48 SB_DFFR
+       3 SB_DFFS
+     241 SB_DFFER
+     129 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000000010101
+     136 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000011001011
+     192 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000100010010
+      24 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000100001011
+      12 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000001100010
+     132 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000011100000
+     192 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000010100001
+      12 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000010000101
+
+14.43.17.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+14.43.17.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+14.43.17.3. Executing XAIGER2 backend.
+<suppressed ~1827 debug messages>
+Extracted 5236 AND gates and 0 wires from module `pochoco_soc' to a netlist network with 2268 inputs and 4894 outputs.
+
+14.43.17.4. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+14.43.17.5. Executing ABC9.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_lut <abc-temp-dir>/input.lut 
+ABC: + read_box <abc-temp-dir>/input.box 
+ABC: + &read <abc-temp-dir>/input.xaig 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    621/   2166  and =    2825  lev =   33 (2.87)  mem = 0.14 MB  box = 1384  bb = 1121
+ABC: Warning: AIG with boxes has internal fanout in 0 complex flops and 43 carries.
+ABC: + &scorr 
+ABC: Warning: The network is combinational.
+ABC: + &sweep 
+ABC: + &dc2 
+ABC: + &dch -f -r 
+ABC: + &ps 
+ABC: <abc-temp-dir>/input : i/o =    621/   2166  and =    3622  lev =   35 (2.44)  mem = 0.15 MB  ch =  439  box = 1384  bb = 1121
+ABC: cst =       0  cls =    359  lit =     439  unused =    5092  proof =     0
+ABC: Warning: AIG with boxes has internal fanout in 0 complex flops and 43 carries.
+ABC: + &if -W 250 -v 
+ABC: K = 4. Memory (bytes): Truth =    0. Cut =   64. Obj =  144. Set =  672. CutMin = no
+ABC: Node =    3622.  Ch =   359.  Total mem =    1.65 MB. Peak cut mem =    0.10 MB.
+ABC: P:  Del = 9834.00.  Ar =    1146.0.  Edge =     4191.  Cut =    23424.  T =     0.00 sec
+ABC: P:  Del = 9834.00.  Ar =    1100.0.  Edge =     4142.  Cut =    21687.  T =     0.00 sec
+ABC: P:  Del = 9834.00.  Ar =    1062.0.  Edge =     3448.  Cut =    24263.  T =     0.00 sec
+ABC: F:  Del = 9834.00.  Ar =     909.0.  Edge =     3111.  Cut =    22471.  T =     0.00 sec
+ABC: A:  Del = 9834.00.  Ar =     908.0.  Edge =     3004.  Cut =    21229.  T =     0.00 sec
+ABC: A:  Del = 9834.00.  Ar =     908.0.  Edge =     3003.  Cut =    21860.  T =     0.00 sec
+ABC: Total time =     0.02 sec
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + &mfs 
+ABC: + &ps -l 
+ABC: <abc-temp-dir>/input : i/o =    621/   2166  and =    2650  lev =   29 (2.40)  mem = 0.14 MB  box = 1384  bb = 1121
+ABC: Mapping (K=4)  :  lut =    904  edge =    2964  lev =   17 (1.58)  levB =   43  mem = 0.06 MB
+ABC: LUT = 904 : 2=190 21.0 %  3=272 30.1 %  4=442 48.9 %  Ave = 3.28
+ABC: Warning: AIG with boxes has internal fanout in 0 complex flops and 43 carries.
+ABC: + &write -n <abc-temp-dir>/output.aig 
+ABC: + &verify 
+ABC: Networks are equivalent.  Time =     0.10 sec
+ABC: + time 
+ABC: elapse: 0.79 seconds, total: 0.79 seconds
+
+14.43.17.6. Executing AIGER frontend.
+<suppressed ~10 debug messages>
+Removed 3764 unused cells and 9884 unused wires.
+
+14.43.17.7. Executing ABC_OPS_REINTEGRATE pass (reintegrate ABC mapped design into module).
+ABC RESULTS:              $lut cells:      927
+ABC RESULTS:   $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 cells:      263
+ABC RESULTS:   \SB_DFFER_$abc9_byp cells:      241
+ABC RESULTS:   \SB_DFFR_$abc9_byp cells:       48
+ABC RESULTS:   \SB_DFFS_$abc9_byp cells:        3
+ABC RESULTS:           input signals:      427
+ABC RESULTS:          output signals:       16
+<suppressed ~2787 debug messages>
+Removing temp directory.
+
+14.43.18. Executing TECHMAP pass (map to technology primitives).
+
+14.43.18.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/abc9_unmap.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/abc9_unmap.v' to AST representation.
+Generating RTLIL representation for module `$__DFF_x__$abc9_flop'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Successfully finished Verilog frontend.
+
+14.43.18.2. Continuing TECHMAP pass.
+Using template SB_DFFER_$abc9_byp for cells of type SB_DFFER_$abc9_byp.
+Using template $paramod$4ad43fb7070455dd5e2735492b9aac1619ef5e01\SB_RAM40_4K for cells of type $paramod$4ad43fb7070455dd5e2735492b9aac1619ef5e01\SB_RAM40_4K.
+Using template $paramod$32cd470f70e6b40c36663bea28a26e29a0b19a19\SB_RAM40_4K for cells of type $paramod$32cd470f70e6b40c36663bea28a26e29a0b19a19\SB_RAM40_4K.
+Using template $paramod$80a96335320a62624c8f0c2b7029c3376ae7a91a\SB_RAM40_4K for cells of type $paramod$80a96335320a62624c8f0c2b7029c3376ae7a91a\SB_RAM40_4K.
+Using template $paramod$bd10af97ae208fb1c8284ce30bcbdb02fcb6b839\SB_RAM40_4K for cells of type $paramod$bd10af97ae208fb1c8284ce30bcbdb02fcb6b839\SB_RAM40_4K.
+Using template $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 for cells of type $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1.
+Using template SB_DFFR_$abc9_byp for cells of type SB_DFFR_$abc9_byp.
+Using template $paramod$23dd8c799cf8365f3c773ea1006e20f1d608155f\SB_RAM40_4K for cells of type $paramod$23dd8c799cf8365f3c773ea1006e20f1d608155f\SB_RAM40_4K.
+Using template SB_DFFS_$abc9_byp for cells of type SB_DFFS_$abc9_byp.
+No more expansions possible.
+<suppressed ~582 debug messages>
+
+14.44. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+14.45. Executing TECHMAP pass (map to technology primitives).
+
+14.45.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+14.45.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~22 debug messages>
+Removed 172 unused cells and 8330 unused wires.
+
+14.46. Executing OPT_LUT pass (optimize LUTs).
+Discovering LUTs.
+Number of LUTs:     1206
+  1-LUT               23
+  2-LUT              199
+  3-LUT              521
+  4-LUT              463
+  with \SB_CARRY    (#0)  235
+  with \SB_CARRY    (#1)  235
+
+Eliminating LUTs.
+Number of LUTs:     1206
+  1-LUT               23
+  2-LUT              199
+  3-LUT              521
+  4-LUT              463
+  with \SB_CARRY    (#0)  235
+  with \SB_CARRY    (#1)  235
+
+Combining LUTs.
+Number of LUTs:     1202
+  1-LUT               23
+  2-LUT              194
+  3-LUT              519
+  4-LUT              466
+  with \SB_CARRY    (#0)  235
+  with \SB_CARRY    (#1)  235
+
+Eliminated 0 LUTs.
+Combined 4 LUTs.
+<suppressed ~7000 debug messages>
+
+14.47. Executing TECHMAP pass (map to technology primitives).
+
+14.47.1. Executing Verilog-2005 frontend: /home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v
+Parsing Verilog input from `/home/conib/oss-cad-suite/lib/../share/yosys/ice40/cells_map.v' to AST representation.
+Generating RTLIL representation for module `$lut'.
+Successfully finished Verilog frontend.
+
+14.47.2. Continuing TECHMAP pass.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000001\LUT=2'01 for cells of type $lut.
+Using template $paramod$fd904e9e35cfd343a9df248824bd3f1408724879$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10111000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1000 for cells of type $lut.
+Using template $paramod$a9ebd93bc2fc1a9f7fc387533c3e17044ba51058$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000001 for cells of type $lut.
+Using template $paramod$cde361a621e929168e2e29211efd6e41391c35c1$lut for cells of type $lut.
+Using template $paramod$0425f46a1444788a7d60572c26dbde5e7cb29de0$lut for cells of type $lut.
+Using template $paramod$47a8214374025465e226fa66bee690ff33268a25$lut for cells of type $lut.
+Using template $paramod$f2d65ac67065693e28d8e118b38ca00c572310a1$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0100 for cells of type $lut.
+Using template $paramod$59848369e5f408d15e0c8c710ff689c98ce02999$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0010 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11111000 for cells of type $lut.
+Using template $paramod$af01034afe1bdbc87587d263805971d96e724ed7$lut for cells of type $lut.
+Using template $paramod$c558182ca6649a2d62585dbabdcbd4e932559c7e$lut for cells of type $lut.
+Using template $paramod$a06aa83841491819ea0cf939b57a7ccfb595b114$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0001 for cells of type $lut.
+Using template $paramod$364c9ffbffac467d60dfec81bba4e18476c15602$lut for cells of type $lut.
+Using template $paramod$9264cd5418c36d754331aa206e64072e8dbf89db$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10001011 for cells of type $lut.
+Using template $paramod$b45e5cb971154e30a797eecb0461619c3eeae12d$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000010 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10000000 for cells of type $lut.
+Using template $paramod$9e354de8d358bf081aa0c089488ea3bc5b7c2fd9$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100100 for cells of type $lut.
+Using template $paramod$bba54c1ef87367812b4c15f4aed5ac70773df775$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001011 for cells of type $lut.
+Using template $paramod$e37822881ef9a040a4bdc215e0bb010f3fe4b901$lut for cells of type $lut.
+Using template $paramod$a5516fc31d1e552de2435200bb732b4d4ad63a9c$lut for cells of type $lut.
+Using template $paramod$baa939b0bd5b3e0c8760492528669bd58f640542$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001011 for cells of type $lut.
+Using template $paramod$0de052767abdccc3aefc818722bdc3c7850d25d6$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000111 for cells of type $lut.
+Using template $paramod$f430edf78d0851a368056770966ef6ea21be8583$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01110100 for cells of type $lut.
+Using template $paramod$30305e55a780880b9c824fe3509a4d981acb0f2b$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001010 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10101100 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01010011 for cells of type $lut.
+Using template $paramod$81222ef5610a5fda47edb055a14a06ce3f531e9d$lut for cells of type $lut.
+Using template $paramod$9d707d218adbd63b6f9a0c79d7ee037306fb6296$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01000000 for cells of type $lut.
+Using template $paramod$19f568890ed784cb1efc3ce1b67eed20a6c54d9a$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000100 for cells of type $lut.
+Using template $paramod$5ad5dab2319eaa393748d74a6ae3cf6d24e40054$lut for cells of type $lut.
+Using template $paramod$b68f9800cc1bf69afcfbc0567a25e43ebb01456c$lut for cells of type $lut.
+Using template $paramod$9cc51547ab44a72dd506ee5bb84a864365a103da$lut for cells of type $lut.
+Using template $paramod$6d6beead1425af15cf78b27fd9b11b41b5d4bce8$lut for cells of type $lut.
+Using template $paramod$c707a1fc64694850abea190f07d7585233312c32$lut for cells of type $lut.
+Using template $paramod$8d34633a393a9c1b764705ff3781c5dc576977fe$lut for cells of type $lut.
+Using template $paramod$024f437069ede126a08cbaf2540201977a378569$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0110 for cells of type $lut.
+Using template $paramod$571404c0889eaf57f492cb5e37f8acb5df5852f9$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1001 for cells of type $lut.
+Using template $paramod$a067ca065a0e8fdac308d6893e69914865d54ec4$lut for cells of type $lut.
+Using template $paramod$ca1d48527df516f209cb40a6149324209c84bc69$lut for cells of type $lut.
+Using template $paramod$df2c5671757930949ccad092458a7f705f78ea6a$lut for cells of type $lut.
+Using template $paramod$608f40069c27841a5b3bdf03643a34bdc8974072$lut for cells of type $lut.
+Using template $paramod$5a621b016c894274d07edef48c49b401a15fd796$lut for cells of type $lut.
+Using template $paramod$4e3a41525a4d2833dbc566bd97b389a32bc7ffd0$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0111 for cells of type $lut.
+Using template $paramod$2c5744b1140d1bffcfbc5b3a5098e5a9ebbec559$lut for cells of type $lut.
+Using template $paramod$e3f15dbf386eb2d9773236c73b6cf924ec3294ee$lut for cells of type $lut.
+Using template $paramod$658b9ed803f0d3d335616d3858b53e0a2522f1e8$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01001110 for cells of type $lut.
+Using template $paramod$873c285bdccf0ac2b60d2304ea5cd14bf211d2a6$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11111011 for cells of type $lut.
+Using template $paramod$6e46ec5a196ba1a24b8e69ab094cadc07c13ac1f$lut for cells of type $lut.
+Using template $paramod$21046a8611594684006be70fb75872f96d093a22$lut for cells of type $lut.
+Using template $paramod$fb2de0338fd9cb56279bec3d2d5d229fcea1942b$lut for cells of type $lut.
+Using template $paramod$4976b5f7a7b9f6e596e742c7d9dd919d8c62448f$lut for cells of type $lut.
+Using template $paramod$8e62b61e89c767f8bd613473dfffc9758798236d$lut for cells of type $lut.
+Using template $paramod$be48d952fcad8a16b8d84daa4c48a3065f343e5e$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10001111 for cells of type $lut.
+Using template $paramod$daac9b1e7bb2ac018f7132a3fbe0026ddd7b1a71$lut for cells of type $lut.
+Using template $paramod$7e3de18263fb7d0a2e12a4401120994e66bde6a4$lut for cells of type $lut.
+Using template $paramod$219b71aec9a19e7a27754ed85a7d6cdad9e5ec96$lut for cells of type $lut.
+Using template $paramod$66b5016d49b8000f3491cb9fb88ac46073e4f723$lut for cells of type $lut.
+Using template $paramod$35369ee2661bc6f22afa7fd33e082ebba93672ba$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01110000 for cells of type $lut.
+Using template $paramod$6a3d1b4c6389888034ca851571f0d03f46d1c4e9$lut for cells of type $lut.
+Using template $paramod$3a2f8a502a5ee17604f690e970b5268b4c2b8e9a$lut for cells of type $lut.
+Using template $paramod$896b55ef74e43fc134eb7c421f894fb76460f3e3$lut for cells of type $lut.
+Using template $paramod$214ce2dbb78cda81e40f1a936faa64a685be5a87$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00100000 for cells of type $lut.
+Using template $paramod$526e4703e3f9e5bf75da836fd3d4410dd76747a6$lut for cells of type $lut.
+Using template $paramod$d6afb830184e215fe4d6969aa88fa83357411b3c$lut for cells of type $lut.
+Using template $paramod$d21d214a5aa271f2d9da3f90f22432c0ecee130f$lut for cells of type $lut.
+Using template $paramod$5a3b726670ce434c27ab6d39e16edfbe9baa03b2$lut for cells of type $lut.
+Using template $paramod$8512f4fb47fa9596f76cdbe5b407a5b54df368e7$lut for cells of type $lut.
+Using template $paramod$865395c0228487a64a8e4011cecafc2c64b79f2b$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001001 for cells of type $lut.
+Using template $paramod$b1680225cc6a5792caa95f54b8b3218fae21705d$lut for cells of type $lut.
+Using template $paramod$150ee00bee81b2fcb159e621f4ef27bccb5ede20$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010011 for cells of type $lut.
+Using template $paramod$3a0a392069bc969f34c65c546a8c56fbbb67e282$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00001101 for cells of type $lut.
+Using template $paramod$101238f3d8d49ab12a9b49a2f01cd503b26e9c61$lut for cells of type $lut.
+Using template $paramod$d7856980c8e3df62f97c26ab34037f33a9e831b5$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010101 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00101010 for cells of type $lut.
+Using template $paramod$f9e6b8c8bbaa4b164a91075c553341d15958d0ba$lut for cells of type $lut.
+Using template $paramod$8d7a8d6e3356de09670738ba85f2c6b874f6b06d$lut for cells of type $lut.
+Using template $paramod$df196ed0a1da5c4a58c5e08a1dac304fd3fccaab$lut for cells of type $lut.
+Using template $paramod$e46703b423a661cd7d311c41833ea655969702cc$lut for cells of type $lut.
+Using template $paramod$ba42666ded03385eacc51ba8d27c36e3ffc0a26f$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11010000 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01010100 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00110001 for cells of type $lut.
+Using template $paramod$4385b611926e5c0509dba4de58311d325da0ff0d$lut for cells of type $lut.
+Using template $paramod$7f7628783c4bce0004ad33a8b19eb7a98c9598af$lut for cells of type $lut.
+Using template $paramod$72043e0aa7fa64cb454e3c2ca3dbe1636171896a$lut for cells of type $lut.
+Using template $paramod$31f0a66a4b242b524303bfb4ac95c05ad74158f8$lut for cells of type $lut.
+Using template $paramod$910be30328e053070aa1002dad9959dbae4c5280$lut for cells of type $lut.
+Using template $paramod$f8fc9bdd0c8b1eea493d53eae8bc35d8089b2dc0$lut for cells of type $lut.
+Using template $paramod$1d18749bd79ee80b63813dfc0132e4ef56cbe1c5$lut for cells of type $lut.
+Using template $paramod$b3edf224485e2ad7271e6d7ad3bc9a16600910c7$lut for cells of type $lut.
+Using template $paramod$41a800cf8ab34ffd8bd6b27becdd9b32af451047$lut for cells of type $lut.
+Using template $paramod$b0480ff462270525aa9e807944c1881bc20bd836$lut for cells of type $lut.
+Using template $paramod$9b077dfefff5cf79a47f9f47436d486c647f1113$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001110 for cells of type $lut.
+Using template $paramod$f3b603d1450c2c61ce732232fcb5fe1f2884aa83$lut for cells of type $lut.
+Using template $paramod$0d3ac82cf5b8a192d5ff4c23e3143360366ae882$lut for cells of type $lut.
+Using template $paramod$5dc745bb48e2cf535179547ba13f0fe5364d6d54$lut for cells of type $lut.
+Using template $paramod$ead66ba22839f96e739c8f1b5a09bc1717b3be02$lut for cells of type $lut.
+Using template $paramod$53ce561f80f32d4298a3beadc88b6c5c78293221$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11101010 for cells of type $lut.
+Using template $paramod$a7be344af0979c41b8930051bf1455c2976339f4$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1101 for cells of type $lut.
+Using template $paramod$a5ca24457e6d029bf6e2fadc6ac169c07ba7c909$lut for cells of type $lut.
+Using template $paramod$f5c23b297b0a8ca096118d63d2c74ddd6cbea134$lut for cells of type $lut.
+Using template $paramod$651e836885d95717c36e69441422c3fe04ee5f4d$lut for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00111011 for cells of type $lut.
+Using template $paramod$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11110100 for cells of type $lut.
+Using template $paramod$a15fd389a2f54cb7b94707b25934d226e68d9e2e$lut for cells of type $lut.
+No more expansions possible.
+<suppressed ~2712 debug messages>
+Removed 0 unused cells and 2822 unused wires.
+
+14.48. Executing AUTONAME pass.
+Renamed 3315 objects in module pochoco_soc.
+<suppressed ~3315 debug messages>
+
+14.49. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pochoco_soc'. Setting top module to pochoco_soc.
+
+14.49.1. Analyzing design hierarchy..
+Top module:  \pochoco_soc
+
+14.49.2. Analyzing design hierarchy..
+Top module:  \pochoco_soc
+Removed 0 unused modules.
+
+14.50. Printing statistics.
+
+=== pochoco_soc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1470 wires
+     3727 wire bits
+     1470 public wires
+     3727 public wire bits
+       21 ports
+       27 port bits
+       25 cells
+       13   $scopeinfo
+       12   SB_RAM40_4K
+     1876 submodules
+      253   SB_CARRY
+       77   SB_DFF
+       48   SB_DFFE
+      241   SB_DFFER
+       48   SB_DFFR
+        3   SB_DFFS
+        4   SB_DFFSR
+     1202   SB_LUT4
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       25 pochoco_soc
+
+        +----------Count including submodules.
+        | 
+     1470 wires
+     3727 wire bits
+     1470 public wires
+     3727 public wire bits
+       21 ports
+       27 port bits
+        - memories
+        - memory bits
+        - processes
+       25 cells
+       13   $scopeinfo
+       12   SB_RAM40_4K
+     1876 submodules
+      253   SB_CARRY
+       77   SB_DFF
+       48   SB_DFFE
+      241   SB_DFFER
+       48   SB_DFFR
+        3   SB_DFFS
+        4   SB_DFFSR
+     1202   SB_LUT4
+
+14.51. Executing CHECK pass (checking for obvious problems).
+Checking module pochoco_soc...
+Found and reported 0 problems.
+
+14.52. Executing JSON backend.
+
+15. Printing statistics.
+
+=== pochoco_soc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1470 wires
+     3727 wire bits
+     1470 public wires
+     3727 public wire bits
+       21 ports
+       27 port bits
+     1901 cells
+       13   $scopeinfo
+      253   SB_CARRY
+       77   SB_DFF
+       48   SB_DFFE
+      241   SB_DFFER
+       48   SB_DFFR
+        3   SB_DFFS
+        4   SB_DFFSR
+     1202   SB_LUT4
+       12   SB_RAM40_4K
+
+End of script. Logfile hash: de4f7f78e1, time: 4.66s, user: 2.67s, system: 0.29s, MEM: 52.40 MB peak
+Yosys 0.70+286 (git sha1 63eecf3dd, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 37% 11x techmap (1 sec), 22% 1x abc9_exe (0 sec), ...

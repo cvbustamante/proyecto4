@@ -1,0 +1,14 @@
+WARNING: rtl/pochoco_ram.v:36: $readmemh(build/ema/trade.hex): Not enough words in the file for the requested range [0:511].
+Serie: tb/practica.csv  periodo 100000 ns  ticks 20000
+Patrimonio final:          10056
+Ordenes ejecutadas:        22
+Perdida maxima:            5886
+No operar:                 10000
+Comprar y mantener:        6497
+Peor caso precio->decision: 240 ciclos (disponibles: 2262)
+Peor caso decision->poll:   34 ciclos
+PASS MISO sin valores X
+PASS el programa escribe DECISION
+PASS el programa lee todos los precios
+PASS la decision llega antes del siguiente tick
+Testbenchs aprobados: 4/4

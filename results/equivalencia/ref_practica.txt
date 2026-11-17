@@ -1,0 +1,6 @@
+serie /mnt/c/Users/conib/Desktop/arq/Proyecto4arq/ref/../tb/practica.csv, 20000 ticks
+patrimonio final:   10056
+ordenes:            22  (comisiones 110)
+perdida maxima:     5886
+no operar:          10000
+comprar y mantener: 6497

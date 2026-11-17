@@ -1,0 +1,25 @@
+
+15. Printing statistics.
+
+=== pochoco_soc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      971 wires
+     2646 wire bits
+      971 public wires
+     2646 public wire bits
+       21 ports
+       27 port bits
+     1344 cells
+       13   $scopeinfo
+      153   SB_CARRY
+       77   SB_DFF
+       40   SB_DFFE
+      127   SB_DFFER
+        7   SB_DFFR
+        3   SB_DFFS
+        4   SB_DFFSR
+      908   SB_LUT4
+       12   SB_RAM40_4K
+
